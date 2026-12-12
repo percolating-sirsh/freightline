@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 1.0,
+   "last_sign_minutes_ago": 1.5,
    "machine": 0.0,
-   "minutes_in_hand": 2.4,
+   "minutes_in_hand": 2.8,
    "minutes_left": null,
    "module": "console",
    "note": "Claimed console; recorded API need and reading signed visual contract before building",
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": 2.4
+   "worked": 2.8
   },
   {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.5,
    "machine": 0.0,
-   "minutes_in_hand": 2.7,
+   "minutes_in_hand": 3.1,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,15 +40,15 @@
     "project",
     "app"
    ],
-   "worked": 2.7
+   "worked": 3.1
   },
   {
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 1.0,
+   "last_sign_minutes_ago": 1.4,
    "machine": 0.0,
-   "minutes_in_hand": 2.2,
+   "minutes_in_hand": 2.7,
    "minutes_left": null,
    "module": "utilities",
    "note": "Claimed utility module and coordinating precise contracts",
@@ -60,7 +60,7 @@
    "surface": [
     "utilities"
    ],
-   "worked": 2.2
+   "worked": 2.7
   }
  ],
  "faults": [
@@ -74,7 +74,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 1.3
+  "oldest_minutes": 1.7
  },
  "open_unheld": [
   "api",
@@ -98,6 +98,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116086.3,
- "written_at": "2026-12-12 22:54:46 UTC"
+ "written": 1797116113.9,
+ "written_at": "2026-12-12 22:55:13 UTC"
 }
