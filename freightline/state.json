@@ -4,29 +4,29 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 1.2,
+   "minutes_in_hand": 1.4,
    "minutes_left": null,
    "module": "console",
-   "note": null,
-   "of": null,
+   "note": "Claimed console; recorded API need and reading signed visual contract before building",
+   "of": 5,
    "reason": "its need on freightline/console/interface.py is unanswered",
    "staffed": 1.0,
-   "state": "blocked",
-   "step": null,
+   "state": "working",
+   "step": 1,
    "surface": [
     "console"
    ],
-   "worked": 1.2
+   "worked": 1.4
   },
   {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 1.5,
+   "minutes_in_hand": 1.7,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,27 +40,27 @@
     "project",
     "app"
    ],
-   "worked": 1.5
+   "worked": 1.7
   },
   {
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 1.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 1.0,
+   "minutes_in_hand": 1.2,
    "minutes_left": null,
    "module": "utilities",
    "note": null,
    "of": null,
-   "reason": null,
+   "reason": "its need on freightline/utilities/interface.py is unanswered",
    "staffed": 1.2,
-   "state": "working",
+   "state": "blocked",
    "step": null,
    "surface": [
     "utilities"
    ],
-   "worked": 1.0
+   "worked": 1.2
   }
  ],
  "faults": [
@@ -73,8 +73,8 @@
   "fault line: the card telemetry is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
-  "count": 1,
-  "oldest_minutes": 0.1
+  "count": 2,
+  "oldest_minutes": 0.3
  },
  "open_unheld": [
   "api",
@@ -95,8 +95,8 @@
  },
  "working": [
   "architect",
-  "axle"
+  "stencil"
  ],
- "written": 1797116015.1,
- "written_at": "2026-12-12 22:53:35 UTC"
+ "written": 1797116026.5,
+ "written_at": "2026-12-12 22:53:46 UTC"
 }
