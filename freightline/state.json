@@ -4,7 +4,7 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 3.2,
+   "last_sign_minutes_ago": 3.3,
    "machine": 0.0,
    "minutes_in_hand": 4.6,
    "minutes_left": null,
@@ -40,13 +40,13 @@
     "project",
     "app"
    ],
-   "worked": 4.8
+   "worked": 4.9
   },
   {
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 1.6,
+   "last_sign_minutes_ago": 1.7,
    "machine": 0.0,
    "minutes_in_hand": 4.4,
    "minutes_left": null,
@@ -63,16 +63,12 @@
    "worked": 4.4
   }
  ],
- "faults": [
-  "fault line: the card api is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 2,
   "oldest_minutes": 3.5
  },
- "open_unheld": [
-  "api"
- ],
+ "open_unheld": [],
  "processors": 10,
  "project": "freightline",
  "serves": 10,
@@ -86,6 +82,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116218.1,
- "written_at": "2026-12-12 22:56:58 UTC"
+ "written": 1797116220.9,
+ "written_at": "2026-12-12 22:57:00 UTC"
 }
