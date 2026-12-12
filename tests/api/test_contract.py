@@ -2,6 +2,6 @@
 from tests.util import real
 
 
-def test_api_is_built():
-    """API-0: api exposes build()."""
+def test_api_is_built() -> None:
+    """API-1: api exposes build()."""
     assert callable(real("api"))
