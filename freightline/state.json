@@ -44,9 +44,9 @@
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 3.6,
+   "last_sign_minutes_ago": 3.7,
    "machine": 0.0,
-   "minutes_in_hand": 3.6,
+   "minutes_in_hand": 3.7,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -58,19 +58,15 @@
    "surface": [
     "repository"
    ],
-   "worked": 3.6
+   "worked": 3.7
   }
  ],
- "faults": [
-  "fault line: the card docker-delivery is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 9.6
+  "oldest_minutes": 9.7
  },
- "open_unheld": [
-  "docker-delivery"
- ],
+ "open_unheld": [],
  "processors": 10,
  "project": "freightline",
  "serves": 10,
@@ -84,6 +80,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116587.8,
- "written_at": "2026-12-12 23:03:07 UTC"
+ "written": 1797116590.7,
+ "written_at": "2026-12-12 23:03:10 UTC"
 }

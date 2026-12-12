@@ -3,7 +3,7 @@
  "id": "docker-delivery",
  "module": "project",
  "owner": null,
- "status": "open",
+ "status": "parked",
  "surface": [
   "project"
  ],
