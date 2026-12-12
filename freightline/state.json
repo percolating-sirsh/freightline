@@ -4,27 +4,27 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": 0.4,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 0.4,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "api",
-   "note": null,
-   "of": null,
+   "note": "Claimed API; confirmed protocols and HTTP schemas; implementing secure cookie and error boundary",
+   "of": 4,
    "reason": null,
    "staffed": 8.5,
    "state": "working",
-   "step": null,
+   "step": 1,
    "surface": [
     "api"
    ],
-   "worked": 0.4
+   "worked": 0.5
   },
   {
    "agent": "architect",
    "card": "incidents",
    "claimed": 1797116414.317,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": -0.0,
    "machine": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
@@ -67,7 +67,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 6.8
+  "oldest_minutes": 6.9
  },
  "open_unheld": [
   "application-join",
@@ -78,14 +78,14 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "a2f348410afd6dfd436a30470572ba33789a39b6",
-  "subject": "card: Freightline runs its application and durable PostgreSQL through Docker Compose with reproducible main CI"
+  "commit": "2d77736f7224851698ada03450066d5c6143535b",
+  "subject": "incidents: only operators and managers may change exception ownership and state"
  },
  "working": [
   "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116417.9,
- "written_at": "2026-12-12 23:00:17 UTC"
+ "written": 1797116421.9,
+ "written_at": "2026-12-12 23:00:21 UTC"
 }
