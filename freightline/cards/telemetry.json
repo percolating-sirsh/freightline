@@ -2,7 +2,7 @@
  "id": "telemetry",
  "module": "telemetry",
  "owner": null,
- "status": "open",
+ "status": "parked",
  "surface": [
   "telemetry"
  ],

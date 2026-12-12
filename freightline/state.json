@@ -6,7 +6,7 @@
    "claimed": 1797115943.696,
    "last_sign_minutes_ago": 3.0,
    "machine": 0.0,
-   "minutes_in_hand": 4.3,
+   "minutes_in_hand": 4.4,
    "minutes_left": null,
    "module": "console",
    "note": "Claimed console; recorded API need and reading signed visual contract before building",
@@ -18,7 +18,7 @@
    "surface": [
     "console"
    ],
-   "worked": 4.3
+   "worked": 4.4
   },
   {
    "agent": "architect",
@@ -46,9 +46,9 @@
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 1.3,
+   "last_sign_minutes_ago": 1.4,
    "machine": 0.0,
-   "minutes_in_hand": 4.1,
+   "minutes_in_hand": 4.2,
    "minutes_left": null,
    "module": "utilities",
    "note": "UTC and exact cents checks passed; waiting live clause commit",
@@ -60,7 +60,7 @@
    "surface": [
     "utilities"
    ],
-   "worked": 4.1
+   "worked": 4.2
   }
  ],
  "faults": [
@@ -68,20 +68,18 @@
   "fault line: the card approvals is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card incidents is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card repository is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card shipments is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card telemetry is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card shipments is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 3.2
+  "oldest_minutes": 3.3
  },
  "open_unheld": [
   "api",
   "approvals",
   "incidents",
   "repository",
-  "shipments",
-  "telemetry"
+  "shipments"
  ],
  "processors": 10,
  "project": "freightline",
@@ -96,6 +94,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116202.4,
- "written_at": "2026-12-12 22:56:42 UTC"
+ "written": 1797116205.1,
+ "written_at": "2026-12-12 22:56:45 UTC"
 }
