@@ -1,0 +1,43 @@
+name: Main build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: freightline
+          POSTGRES_PASSWORD: freightline_ci
+          POSTGRES_DB: freightline_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U freightline -d freightline_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgresql://freightline:freightline_ci@127.0.0.1:5432/freightline_test
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/checkout@v4
+        with:
+          repository: Percolation-Labs/p8-build
+          ref: faa3666f46181ed9ed0cdc3ff5b991e066778a76
+          path: .ci/p8-tool
+      - name: Schematic, boundaries and quality
+        run: python .ci/p8-tool/tools/p8.py check
+      - name: Contracts and real PostgreSQL acceptance
+        run: python -B -m pytest -q -p no:cacheprovider tests
+      - name: Build runnable image
+        run: docker build -t freightline:ci .
