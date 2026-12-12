@@ -4,7 +4,7 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
    "minutes_in_hand": 1.1,
    "minutes_left": null,
@@ -24,7 +24,7 @@
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 1.4,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 1.4,
    "minutes_left": null,
@@ -46,9 +46,9 @@
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 0.9,
+   "last_sign_minutes_ago": 1.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.9,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "utilities",
    "note": null,
@@ -60,7 +60,7 @@
    "surface": [
     "utilities"
    ],
-   "worked": 0.9
+   "worked": 1.0
   }
  ],
  "faults": [
@@ -74,7 +74,7 @@
  ],
  "needs_unclaimed": {
   "count": 1,
-  "oldest_minutes": -0.0
+  "oldest_minutes": 0.1
  },
  "open_unheld": [
   "api",
@@ -97,6 +97,6 @@
   "architect",
   "axle"
  ],
- "written": 1797116009.5,
- "written_at": "2026-12-12 22:53:29 UTC"
+ "written": 1797116012.6,
+ "written_at": "2026-12-12 22:53:32 UTC"
 }
