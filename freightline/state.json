@@ -6,7 +6,7 @@
    "claimed": 1797116391.796,
    "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 0.5,
+   "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "api",
    "note": "Claimed API; confirmed protocols and HTTP schemas; implementing secure cookie and error boundary",
@@ -18,15 +18,15 @@
    "surface": [
     "api"
    ],
-   "worked": 0.5
+   "worked": 0.6
   },
   {
    "agent": "architect",
    "card": "incidents",
    "claimed": 1797116414.317,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "incidents",
    "note": null,
@@ -38,15 +38,15 @@
    "surface": [
     "incidents"
    ],
-   "worked": 0.1
+   "worked": 0.2
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 0.8,
+   "last_sign_minutes_ago": 0.9,
    "machine": 0.0,
-   "minutes_in_hand": 0.8,
+   "minutes_in_hand": 0.9,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -58,7 +58,7 @@
    "surface": [
     "repository"
    ],
-   "worked": 0.8
+   "worked": 0.9
   }
  ],
  "faults": [
@@ -86,6 +86,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116422.1,
- "written_at": "2026-12-12 23:00:22 UTC"
+ "written": 1797116425.2,
+ "written_at": "2026-12-12 23:00:25 UTC"
 }
