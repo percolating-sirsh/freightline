@@ -1,9 +1,8 @@
-"""Contract for Console. The design stage writes this file. Agents read it and never change it.
-
-Build signature: freightline.console._impl.build() -> Console
+"""CON2-1: Serve accessible freight-terminal static assets, rejecting path traversal.
+Build: build() -> Console. asset('/') serves index.html; /static/... serves named assets.
+No database or FastAPI imports. UTF-8 HTML/CSS/JS have explicit MIME type.
 """
 from typing import Protocol
 
-
 class Console(Protocol):
-    """Replace this with the operations Console offers. Each one needs a clause in the commit that adds it."""
+    def asset(self, path: str) -> tuple[bytes, str] | None: ...

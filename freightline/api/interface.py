@@ -1,9 +1,10 @@
-"""Contract for Api. The design stage writes this file. Agents read it and never change it.
-
-Build signature: freightline.api._impl.build() -> Api
+"""API-1: Typed HTTP boundary maps domain errors, verified cookie sessions and request IDs.
+API-2: Mutations reject cross-origin requests; cookies HttpOnly/SameSite strict; production TLS required.
+Build: build(shipments: Shipments, incidents: Incidents, approvals: Approvals,
+identity: Identity, telemetry: Telemetry, console: Console) -> FastAPI.
+All routes are documented in .p8/contracts/api.md. Error responses are ErrorBody.
 """
 from typing import Protocol
 
-
 class Api(Protocol):
-    """Replace this with the operations Api offers. Each one needs a clause in the commit that adds it."""
+    """The build function returns a FastAPI ASGI application."""

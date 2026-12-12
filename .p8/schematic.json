@@ -2,12 +2,12 @@
   "name": "freightline",
   "package": "freightline",
   "about": "This file is the source. Boxes are modules, arrows are allowed dependencies. Nothing may import across a missing arrow. NO PATTERNS. Every tracked file belongs to exactly one module: the module lists the file by its full path in files, or the file sits under one of the module's homes, and a listed file wins over a home. A built module owns its implementation folder freightline/<module>/_impl and its test folder tests/<module>, and nothing else. The module contracts belongs to the design stage: it lists every interface.py, every test_contract.py and every package marker by full path, and its home is fakes. So an interface and its implementation are never in the same module, and the agent that builds a module cannot commit a change to its contract, its fake or its gating tests. The module app belongs to the join stage: the composition root and the acceptance tests. The module project holds this folder and the README. A card names modules in surface and its box is exactly those modules. No box is written by hand.",
-  "status": "draft, not signed off",
+  "status": "accepted implementation scope: Freightline enterprise coordination exercise",
   "modules": [
     {
       "id": "utilities",
       "name": "Utilities",
-      "layer": "domain",
+      "layer": "utility",
       "tier": null,
       "prefix": "UTI",
       "table": null,
@@ -20,7 +20,7 @@
     {
       "id": "identity",
       "name": "Identity",
-      "layer": "domain",
+      "layer": "aspect",
       "tier": null,
       "prefix": "IDE",
       "table": null,
@@ -33,7 +33,7 @@
     {
       "id": "telemetry",
       "name": "Telemetry",
-      "layer": "domain",
+      "layer": "aspect",
       "tier": null,
       "prefix": "TEL",
       "table": null,
@@ -46,8 +46,8 @@
     {
       "id": "repository",
       "name": "Repository",
-      "layer": "domain",
-      "tier": null,
+      "layer": "data",
+      "tier": 0,
       "prefix": "REP",
       "table": null,
       "homes": [
@@ -60,7 +60,7 @@
       "id": "shipments",
       "name": "Shipments",
       "layer": "domain",
-      "tier": null,
+      "tier": 1,
       "prefix": "SHI",
       "table": null,
       "homes": [
@@ -73,7 +73,7 @@
       "id": "incidents",
       "name": "Incidents",
       "layer": "domain",
-      "tier": null,
+      "tier": 1,
       "prefix": "INC",
       "table": null,
       "homes": [
@@ -86,7 +86,7 @@
       "id": "approvals",
       "name": "Approvals",
       "layer": "domain",
-      "tier": null,
+      "tier": 1,
       "prefix": "APP",
       "table": null,
       "homes": [
@@ -98,8 +98,8 @@
     {
       "id": "api",
       "name": "Api",
-      "layer": "domain",
-      "tier": null,
+      "layer": "presentation",
+      "tier": 2,
       "prefix": "API",
       "table": null,
       "homes": [
@@ -111,8 +111,8 @@
     {
       "id": "console",
       "name": "Console",
-      "layer": "domain",
-      "tier": null,
+      "layer": "presentation",
+      "tier": 2,
       "prefix": "CON2",
       "table": null,
       "homes": [
@@ -187,15 +187,122 @@
       "table": null,
       "homes": [
         ".p8",
-        "tests/project"
+        "tests/project",
+        "scripts",
+        ".github"
       ],
       "files": [
         ".gitignore",
-        "README.md"
+        "README.md",
+        "compose.yaml",
+        "Dockerfile",
+        "requirements.txt",
+        ".env.example"
       ]
     }
   ],
-  "arrows": [],
+  "arrows": [
+    [
+      "identity",
+      "utilities"
+    ],
+    [
+      "telemetry",
+      "utilities"
+    ],
+    [
+      "repository",
+      "utilities"
+    ],
+    [
+      "shipments",
+      "repository"
+    ],
+    [
+      "shipments",
+      "utilities"
+    ],
+    [
+      "incidents",
+      "repository"
+    ],
+    [
+      "incidents",
+      "utilities"
+    ],
+    [
+      "approvals",
+      "repository"
+    ],
+    [
+      "approvals",
+      "utilities"
+    ],
+    [
+      "api",
+      "utilities"
+    ],
+    [
+      "api",
+      "identity"
+    ],
+    [
+      "api",
+      "telemetry"
+    ],
+    [
+      "api",
+      "shipments"
+    ],
+    [
+      "api",
+      "incidents"
+    ],
+    [
+      "api",
+      "approvals"
+    ],
+    [
+      "api",
+      "console"
+    ],
+    [
+      "app",
+      "utilities"
+    ],
+    [
+      "app",
+      "identity"
+    ],
+    [
+      "app",
+      "telemetry"
+    ],
+    [
+      "app",
+      "repository"
+    ],
+    [
+      "app",
+      "shipments"
+    ],
+    [
+      "app",
+      "incidents"
+    ],
+    [
+      "app",
+      "approvals"
+    ],
+    [
+      "app",
+      "api"
+    ],
+    [
+      "app",
+      "console"
+    ]
+  ],
   "cards": [
     {
       "id": "utilities",

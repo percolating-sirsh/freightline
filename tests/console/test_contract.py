@@ -1,7 +1,10 @@
-"""Contract tests for Console. Each docstring starts with the clause it tests."""
 from tests.util import real
 
 
-def test_console_is_built():
-    """CON2-0: console exposes build()."""
-    assert callable(real("console"))
+def test_terminal_assets_and_traversal() -> None:
+    """CON2-1: Terminal entry renders while traversal cannot expose private files."""
+    console = real("console")()
+    asset = console.asset("/")
+    assert asset is not None and b"FREIGHTLINE" in asset[0].upper()
+    assert "text/html" in asset[1]
+    assert console.asset("/../../.env") is None
