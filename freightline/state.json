@@ -4,9 +4,9 @@
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 7.2,
+   "minutes_in_hand": 7.3,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -28,7 +28,7 @@
    "claimed": 1797116335.768,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.4,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "telemetry",
    "note": null,
@@ -40,13 +40,13 @@
    "surface": [
     "telemetry"
    ],
-   "worked": 0.4
+   "worked": 0.5
   },
   {
    "agent": "stencil",
    "card": "console",
    "machine": 0.0,
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "minutes_in_hand": 6.4,
    "staffed": 1.0,
    "state": "finished",
@@ -56,7 +56,7 @@
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 5.8
+  "oldest_minutes": 5.9
  },
  "open_unheld": [],
  "processors": 10,
@@ -64,13 +64,13 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "a9501c6cbaf953e0fdabe1a1b6397e56b41680ce",
-  "subject": "contracts: tenant and maker-checker behavior has deterministic domain fixtures"
+  "commit": "574254bb77c3e9a0b9216b59c1f5d4e7cdcde63b",
+  "subject": "telemetry: bounded request records omit query strings and validate correlation identifiers"
  },
  "working": [
   "architect",
   "axle"
  ],
- "written": 1797116359.0,
- "written_at": "2026-12-12 22:59:19 UTC"
+ "written": 1797116363.9,
+ "written_at": "2026-12-12 22:59:23 UTC"
 }
