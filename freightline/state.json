@@ -6,7 +6,7 @@
    "claimed": 1797116991.83,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -20,7 +20,7 @@
     "project",
     "app"
    ],
-   "worked": -0.0
+   "worked": 0.0
   },
   {
    "agent": "axle",
@@ -44,12 +44,11 @@
   }
  ],
  "faults": [
-  "fault line: 1 need on freightline/console/interface.py, held by architect on card enterprise-contracts, unclaimed for 16 minutes, past the 10 of flow.card_minutes. Asked by stencil. Take it: p8 take freightline/console/interface.py --agent <you>",
   "fault line: 1 need on freightline/utilities/interface.py, held by architect on card enterprise-contracts, unclaimed for 16 minutes, past the 10 of flow.card_minutes. Asked by axle. Take it: p8 take freightline/utilities/interface.py --agent <you>"
  ],
  "needs_unclaimed": {
-  "count": 3,
-  "oldest_minutes": 16.4
+  "count": 2,
+  "oldest_minutes": 16.1
  },
  "open_unheld": [],
  "processors": 10,
@@ -63,6 +62,6 @@
  "working": [
   "architect"
  ],
- "written": 1797116991.8,
- "written_at": "2026-12-12 23:09:51 UTC"
+ "written": 1797116995.0,
+ "written_at": "2026-12-12 23:09:54 UTC"
 }
