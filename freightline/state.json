@@ -25,21 +25,11 @@
   {
    "agent": "axle",
    "card": "telemetry",
-   "claimed": 1797116335.768,
-   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
+   "minutes_ago": 0.0,
    "minutes_in_hand": 0.5,
-   "minutes_left": null,
-   "module": "telemetry",
-   "note": null,
-   "of": null,
-   "reason": null,
    "staffed": 7.6,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "telemetry"
-   ],
+   "state": "finished",
    "worked": 0.5
   },
   {
@@ -68,9 +58,8 @@
   "subject": "telemetry: bounded request records omit query strings and validate correlation identifiers"
  },
  "working": [
-  "architect",
-  "axle"
+  "architect"
  ],
- "written": 1797116367.5,
+ "written": 1797116367.9,
  "written_at": "2026-12-12 22:59:27 UTC"
 }

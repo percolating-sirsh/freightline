@@ -2,7 +2,7 @@
  "id": "telemetry",
  "module": "telemetry",
  "owner": "axle",
- "status": "doing",
+ "status": "done",
  "surface": [
   "telemetry"
  ],
