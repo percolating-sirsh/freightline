@@ -4,9 +4,9 @@
    "agent": "architect",
    "card": "application-join",
    "claimed": 1797116474.766,
-   "last_sign_minutes_ago": 0.0,
-   "machine": 0.0,
-   "minutes_in_hand": 6.0,
+   "last_sign_minutes_ago": 0.3,
+   "machine": 0.1,
+   "minutes_in_hand": 6.4,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -18,15 +18,15 @@
    "surface": [
     "app"
    ],
-   "worked": 6.0
+   "worked": 6.3
   },
   {
    "agent": "stencil",
    "card": "console-review",
    "claimed": 1797116798.057,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.5,
    "machine": 0.0,
-   "minutes_in_hand": 0.6,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "console",
    "note": null,
@@ -38,15 +38,15 @@
    "surface": [
     "console"
    ],
-   "worked": 0.6
+   "worked": 1.0
   },
   {
    "agent": "axle",
    "card": "docker-delivery",
    "claimed": 1797116821.49,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.6,
    "machine": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -58,17 +58,17 @@
    "surface": [
     "project"
    ],
-   "worked": 0.2
+   "worked": 0.6
   }
  ],
  "faults": [
   "fault line: the card enterprise-contracts waited on shipments, incidents, approvals, api, console, repository, identity, telemetry, utilities and all of them are done. Take it up again: p8 claim enterprise-contracts --agent architect",
-  "fault line: 1 need on freightline/console/interface.py, in the module contracts, which nobody holds, unclaimed for 13 minutes, past the 10 of flow.card_minutes. Asked by stencil. Take it: p8 take freightline/console/interface.py --agent <you>",
+  "fault line: 1 need on freightline/console/interface.py, in the module contracts, which nobody holds, unclaimed for 14 minutes, past the 10 of flow.card_minutes. Asked by stencil. Take it: p8 take freightline/console/interface.py --agent <you>",
   "fault line: 1 need on freightline/utilities/interface.py, in the module contracts, which nobody holds, unclaimed for 13 minutes, past the 10 of flow.card_minutes. Asked by axle. Take it: p8 take freightline/utilities/interface.py --agent <you>"
  ],
  "needs_unclaimed": {
   "count": 3,
-  "oldest_minutes": 13.8
+  "oldest_minutes": 14.1
  },
  "open_unheld": [],
  "processors": 10,
@@ -84,6 +84,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116836.4,
- "written_at": "2026-12-12 23:07:16 UTC"
+ "written": 1797116857.0,
+ "written_at": "2026-12-12 23:07:36 UTC"
 }
