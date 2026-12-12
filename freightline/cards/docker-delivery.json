@@ -2,8 +2,8 @@
  "accept": "Compose app and database healthy; main CI uses isolated PostgreSQL; documented one-command startup and local demo limitations",
  "id": "docker-delivery",
  "module": "project",
- "owner": null,
- "status": "parked",
+ "owner": "axle",
+ "status": "doing",
  "surface": [
   "project"
  ],

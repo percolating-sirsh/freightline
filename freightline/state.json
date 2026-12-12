@@ -6,7 +6,7 @@
    "claimed": 1797116474.766,
    "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 5.7,
+   "minutes_in_hand": 5.8,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -18,15 +18,15 @@
    "surface": [
     "app"
    ],
-   "worked": 5.7
+   "worked": 5.8
   },
   {
    "agent": "stencil",
    "card": "console-review",
    "claimed": 1797116798.057,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 0.3,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "console",
    "note": null,
@@ -38,17 +38,27 @@
    "surface": [
     "console"
    ],
-   "worked": 0.3
+   "worked": 0.4
   },
   {
    "agent": "axle",
-   "card": "repository",
-   "machine": 0.2,
-   "minutes_ago": 0.0,
-   "minutes_in_hand": 7.4,
-   "staffed": 8.2,
-   "state": "finished",
-   "worked": 7.3
+   "card": "docker-delivery",
+   "claimed": 1797116821.49,
+   "last_sign_minutes_ago": 0.0,
+   "machine": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "project",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 6.9,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "project"
+   ],
+   "worked": 0.0
   }
  ],
  "faults": [
@@ -71,8 +81,9 @@
  },
  "working": [
   "architect",
+  "axle",
   "stencil"
  ],
- "written": 1797116818.2,
- "written_at": "2026-12-12 23:06:58 UTC"
+ "written": 1797116821.5,
+ "written_at": "2026-12-12 23:07:01 UTC"
 }
