@@ -1,8 +1,8 @@
 {
  "id": "approvals",
  "module": "approvals",
- "owner": null,
- "status": "parked",
+ "owner": "architect",
+ "status": "doing",
  "surface": [
   "approvals"
  ],
