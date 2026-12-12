@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": 2.2,
+   "last_sign_minutes_ago": 2.6,
    "machine": 0.0,
-   "minutes_in_hand": 3.8,
+   "minutes_in_hand": 4.2,
    "minutes_left": null,
    "module": "api",
    "note": "Claimed API; confirmed protocols and HTTP schemas; implementing secure cookie and error boundary",
@@ -18,15 +18,15 @@
    "surface": [
     "api"
    ],
-   "worked": 3.8
+   "worked": 4.1
   },
   {
    "agent": "architect",
    "card": "application-join",
    "claimed": 1797116474.766,
-   "last_sign_minutes_ago": 2.4,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 2.4,
+   "minutes_in_hand": 2.8,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -38,15 +38,15 @@
    "surface": [
     "app"
    ],
-   "worked": 2.4
+   "worked": 2.8
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 4.1,
+   "last_sign_minutes_ago": 4.5,
    "machine": 0.0,
-   "minutes_in_hand": 4.1,
+   "minutes_in_hand": 4.5,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -58,15 +58,16 @@
    "surface": [
     "repository"
    ],
-   "worked": 4.1
+   "worked": 4.5
   }
  ],
  "faults": [
-  "fault line: 1 need on freightline/console/interface.py, in the module contracts, which nobody holds, unclaimed for 10 minutes, past the 10 of flow.card_minutes. Asked by stencil. Take it: p8 take freightline/console/interface.py --agent <you>"
+  "fault line: 1 need on freightline/console/interface.py, in the module contracts, which nobody holds, unclaimed for 10 minutes, past the 10 of flow.card_minutes. Asked by stencil. Take it: p8 take freightline/console/interface.py --agent <you>",
+  "fault line: 1 need on freightline/utilities/interface.py, in the module contracts, which nobody holds, unclaimed for 10 minutes, past the 10 of flow.card_minutes. Asked by axle. Take it: p8 take freightline/utilities/interface.py --agent <you>"
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 10.2
+  "oldest_minutes": 10.5
  },
  "open_unheld": [],
  "processors": 10,
@@ -82,6 +83,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116618.5,
- "written_at": "2026-12-12 23:03:38 UTC"
+ "written": 1797116641.0,
+ "written_at": "2026-12-12 23:04:01 UTC"
 }
