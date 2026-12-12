@@ -4,7 +4,7 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 3.0,
+   "last_sign_minutes_ago": 3.1,
    "machine": 0.0,
    "minutes_in_hand": 4.4,
    "minutes_left": null,
@@ -26,7 +26,7 @@
    "claimed": 1797115927.06,
    "last_sign_minutes_ago": 0.5,
    "machine": 0.0,
-   "minutes_in_hand": 4.6,
+   "minutes_in_hand": 4.7,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,7 +40,7 @@
     "project",
     "app"
    ],
-   "worked": 4.6
+   "worked": 4.7
   },
   {
    "agent": "axle",
@@ -67,7 +67,6 @@
   "fault line: the card api is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card approvals is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card incidents is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card repository is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card shipments is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -78,7 +77,6 @@
   "api",
   "approvals",
   "incidents",
-  "repository",
   "shipments"
  ],
  "processors": 10,
@@ -94,6 +92,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116205.1,
- "written_at": "2026-12-12 22:56:45 UTC"
+ "written": 1797116207.8,
+ "written_at": "2026-12-12 22:56:47 UTC"
 }
