@@ -1,0 +1,36 @@
+{
+ "agents": [],
+ "faults": [
+  "fault line: 1 files of the module api were edited in place in the shared folder and never put: tests/api/__init__.py. Nobody holds it.",
+  "fault line: 2 files of the module app were edited in place in the shared folder and never put: freightline/__init__.py, freightline/app.py. Nobody holds it.",
+  "fault line: 1 files of the module approvals were edited in place in the shared folder and never put: tests/approvals/__init__.py. Nobody holds it.",
+  "fault line: 1 files of the module console were edited in place in the shared folder and never put: tests/console/__init__.py. Nobody holds it.",
+  "fault line: 30 files of the module contracts were edited in place in the shared folder and never put: fakes/__init__.py, freightline/api/__init__.py, freightline/api/interface.py and 27 more. Nobody holds it.",
+  "fault line: 1 files of the module identity were edited in place in the shared folder and never put: tests/identity/__init__.py. Nobody holds it.",
+  "fault line: 1 files of the module incidents were edited in place in the shared folder and never put: tests/incidents/__init__.py. Nobody holds it.",
+  "fault line: 23 files of the module project were edited in place in the shared folder and never put: .gitignore, .p8/config.json, .p8/contracts/design/README.md and 20 more. Nobody holds it.",
+  "fault line: 1 files of the module repository were edited in place in the shared folder and never put: tests/repository/__init__.py. Nobody holds it.",
+  "fault line: 1 files of the module shipments were edited in place in the shared folder and never put: tests/shipments/__init__.py. Nobody holds it.",
+  "fault line: 1 files of the module telemetry were edited in place in the shared folder and never put: tests/telemetry/__init__.py. Nobody holds it.",
+  "fault line: 1 files of the module utilities were edited in place in the shared folder and never put: tests/utilities/__init__.py. Nobody holds it.",
+  "fault line: the card utilities is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
+ "needs_unclaimed": {
+  "count": 0,
+  "oldest_minutes": null
+ },
+ "open_unheld": [
+  "utilities"
+ ],
+ "processors": 10,
+ "project": "freightline",
+ "serves": 10,
+ "trunk": {
+  "build": null,
+  "commit": null,
+  "subject": null
+ },
+ "working": [],
+ "written": 1797115881.1,
+ "written_at": "2026-12-12 22:51:21 UTC"
+}
