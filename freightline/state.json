@@ -43,25 +43,16 @@
   {
    "agent": "axle",
    "card": "repository",
-   "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 0.6,
    "machine": 0.2,
+   "minutes_ago": 0.0,
    "minutes_in_hand": 7.4,
-   "minutes_left": null,
-   "module": "repository",
-   "note": null,
-   "of": null,
-   "reason": null,
    "staffed": 8.2,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "repository"
-   ],
+   "state": "finished",
    "worked": 7.3
   }
  ],
  "faults": [
+  "fault line: the card enterprise-contracts waited on shipments, incidents, approvals, api, console, repository, identity, telemetry, utilities and all of them are done. Take it up again: p8 claim enterprise-contracts --agent architect",
   "fault line: 1 need on freightline/console/interface.py, in the module contracts, which nobody holds, unclaimed for 13 minutes, past the 10 of flow.card_minutes. Asked by stencil. Take it: p8 take freightline/console/interface.py --agent <you>",
   "fault line: 1 need on freightline/utilities/interface.py, in the module contracts, which nobody holds, unclaimed for 13 minutes, past the 10 of flow.card_minutes. Asked by axle. Take it: p8 take freightline/utilities/interface.py --agent <you>"
  ],
@@ -80,9 +71,8 @@
  },
  "working": [
   "architect",
-  "axle",
   "stencil"
  ],
- "written": 1797116818.1,
+ "written": 1797116818.2,
  "written_at": "2026-12-12 23:06:58 UTC"
 }
