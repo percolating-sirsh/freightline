@@ -43,21 +43,11 @@
   {
    "agent": "architect",
    "card": "shipments",
-   "claimed": 1797116380.627,
-   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
+   "minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "shipments",
-   "note": null,
-   "of": null,
-   "reason": null,
    "staffed": 8.3,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "shipments"
-   ],
+   "state": "finished",
    "worked": 0.2
   }
  ],
@@ -76,10 +66,9 @@
   "subject": "shipments: manifest and detail remain scoped to the authenticated tenant"
  },
  "working": [
-  "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116392.1,
+ "written": 1797116392.5,
  "written_at": "2026-12-12 22:59:52 UTC"
 }
