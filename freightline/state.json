@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
-   "minutes_in_hand": 1.8,
+   "minutes_in_hand": 1.9,
    "minutes_left": null,
    "module": "api",
    "note": "Claimed API; confirmed protocols and HTTP schemas; implementing secure cookie and error boundary",
@@ -18,7 +18,7 @@
    "surface": [
     "api"
    ],
-   "worked": 1.8
+   "worked": 1.9
   },
   {
    "agent": "architect",
@@ -62,13 +62,15 @@
   }
  ],
  "faults": [
+  "fault line: the card console-review is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card docker-delivery is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 8.2
+  "oldest_minutes": 8.3
  },
  "open_unheld": [
+  "console-review",
   "docker-delivery"
  ],
  "processors": 10,
@@ -76,14 +78,14 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "5bea2d42ad735a1146c4b5cbd99127ded0754025",
-  "subject": "approvals: monetary requests require a different manager decision"
+  "commit": "caed69d0326e40880282f6ae994a0776420b5cab",
+  "subject": "card: Freightline console reflects UTC and valid workflow transitions across responsive screens"
  },
  "working": [
   "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116502.3,
- "written_at": "2026-12-12 23:01:42 UTC"
+ "written": 1797116505.3,
+ "written_at": "2026-12-12 23:01:45 UTC"
 }

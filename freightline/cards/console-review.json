@@ -1,0 +1,11 @@
+{
+ "accept": "UTC dates, accurate search hint, valid resolved states, desktop and mobile review with real API workflows",
+ "id": "console-review",
+ "module": "console",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "console"
+ ],
+ "title": "Freightline console reflects UTC and valid workflow transitions across responsive screens"
+}
