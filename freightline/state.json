@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 1.6,
+   "last_sign_minutes_ago": 2.2,
    "machine": 0.0,
-   "minutes_in_hand": 2.9,
+   "minutes_in_hand": 3.5,
    "minutes_left": null,
    "module": "console",
    "note": "Claimed console; recorded API need and reading signed visual contract before building",
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": 2.9
+   "worked": 3.5
   },
   {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.5,
+   "last_sign_minutes_ago": 1.1,
    "machine": 0.0,
-   "minutes_in_hand": 3.2,
+   "minutes_in_hand": 3.8,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,27 +40,27 @@
     "project",
     "app"
    ],
-   "worked": 3.2
+   "worked": 3.8
   },
   {
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.5,
    "machine": 0.0,
-   "minutes_in_hand": 2.7,
+   "minutes_in_hand": 3.3,
    "minutes_left": null,
    "module": "utilities",
-   "note": "Claimed utility module and coordinating precise contracts",
+   "note": "UTC and exact cents checks passed; waiting live clause commit",
    "of": 4,
    "reason": "its need on freightline/utilities/interface.py is unanswered",
    "staffed": 1.2,
    "state": "working",
-   "step": 1,
+   "step": 3,
    "surface": [
     "utilities"
    ],
-   "worked": 2.7
+   "worked": 3.3
   }
  ],
  "faults": [
@@ -74,7 +74,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 1.8
+  "oldest_minutes": 2.4
  },
  "open_unheld": [
   "api",
@@ -98,6 +98,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116118.4,
- "written_at": "2026-12-12 22:55:18 UTC"
+ "written": 1797116153.9,
+ "written_at": "2026-12-12 22:55:53 UTC"
 }
