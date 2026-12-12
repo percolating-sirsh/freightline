@@ -20,15 +20,15 @@
     "project",
     "app"
    ],
-   "worked": 7.1
+   "worked": 7.2
   },
   {
    "agent": "axle",
    "card": "telemetry",
    "claimed": 1797116335.768,
-   "last_sign_minutes_ago": 0.3,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.3,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "telemetry",
    "note": null,
@@ -40,7 +40,7 @@
    "surface": [
     "telemetry"
    ],
-   "worked": 0.3
+   "worked": 0.4
   },
   {
    "agent": "stencil",
@@ -71,6 +71,6 @@
   "architect",
   "axle"
  ],
- "written": 1797116356.7,
- "written_at": "2026-12-12 22:59:16 UTC"
+ "written": 1797116359.0,
+ "written_at": "2026-12-12 22:59:19 UTC"
 }
