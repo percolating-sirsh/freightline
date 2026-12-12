@@ -4,9 +4,9 @@
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797116991.83,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.6,
    "machine": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.8,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -20,13 +20,13 @@
     "project",
     "app"
    ],
-   "worked": 0.1
+   "worked": 0.8
   },
   {
    "agent": "axle",
    "card": "docker-delivery",
    "machine": 0.1,
-   "minutes_ago": 0.5,
+   "minutes_ago": 1.2,
    "minutes_in_hand": 2.5,
    "staffed": 6.9,
    "state": "finished",
@@ -36,7 +36,7 @@
    "agent": "stencil",
    "card": "console-review",
    "machine": 0.0,
-   "minutes_ago": 1.5,
+   "minutes_ago": 2.2,
    "minutes_in_hand": 1.8,
    "staffed": 4.9,
    "state": "finished",
@@ -60,6 +60,6 @@
  "working": [
   "architect"
  ],
- "written": 1797117000.9,
- "written_at": "2026-12-12 23:10:00 UTC"
+ "written": 1797117039.6,
+ "written_at": "2026-12-12 23:10:39 UTC"
 }
