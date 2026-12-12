@@ -2,7 +2,7 @@
  "id": "console",
  "module": "console",
  "owner": "stencil",
- "status": "doing",
+ "status": "done",
  "surface": [
   "console"
  ],
