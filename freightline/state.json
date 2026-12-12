@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": -0.0,
    "machine": 0.0,
-   "minutes_in_hand": 5.0,
+   "minutes_in_hand": 5.1,
    "minutes_left": null,
    "module": "api",
    "note": "Claimed API; confirmed protocols and HTTP schemas; implementing secure cookie and error boundary",
@@ -24,9 +24,9 @@
    "agent": "architect",
    "card": "application-join",
    "claimed": 1797116474.766,
-   "last_sign_minutes_ago": 0.8,
+   "last_sign_minutes_ago": 0.9,
    "machine": 0.0,
-   "minutes_in_hand": 3.6,
+   "minutes_in_hand": 3.7,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -38,15 +38,15 @@
    "surface": [
     "app"
    ],
-   "worked": 3.6
+   "worked": 3.7
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 5.3,
+   "last_sign_minutes_ago": 5.4,
    "machine": 0.0,
-   "minutes_in_hand": 5.3,
+   "minutes_in_hand": 5.4,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -58,7 +58,7 @@
    "surface": [
     "repository"
    ],
-   "worked": 5.3
+   "worked": 5.4
   }
  ],
  "faults": [
@@ -67,7 +67,7 @@
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 11.4
+  "oldest_minutes": 11.5
  },
  "open_unheld": [],
  "processors": 10,
@@ -75,14 +75,14 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "caed69d0326e40880282f6ae994a0776420b5cab",
-  "subject": "card: Freightline console reflects UTC and valid workflow transitions across responsive screens"
+  "commit": "37afeaf0710b473376a76fead4455c8e097b84d9",
+  "subject": "api: authenticated typed workflows preserve request traces and reject cross-origin writes"
  },
  "working": [
   "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116691.0,
- "written_at": "2026-12-12 23:04:50 UTC"
+ "written": 1797116697.3,
+ "written_at": "2026-12-12 23:04:57 UTC"
 }
