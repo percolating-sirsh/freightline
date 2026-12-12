@@ -1,4 +1,5 @@
 """UTI-1: Shared validated values, UTC clocks and exact minor-unit money.
+All shared domain values and errors below are the cross-module boundary.
 Build: build() -> Utilities. Boundary models reject unknown fields.
 """
 from typing import Literal, Protocol

@@ -15,7 +15,7 @@
     "on_commit": true
   },
   "edit": {
-    "in_place": "flag"
+    "in_place": "refuse"
   },
   "quality": {
     "typed": true,
