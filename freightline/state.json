@@ -1,26 +1,6 @@
 {
  "agents": [
   {
-   "agent": "axle",
-   "card": "docker-delivery",
-   "claimed": 1797116821.49,
-   "last_sign_minutes_ago": 0.2,
-   "machine": 0.1,
-   "minutes_in_hand": 2.5,
-   "minutes_left": null,
-   "module": "project",
-   "note": "Compose and CI committed; coordinator checking container health before final closure",
-   "of": 4,
-   "reason": null,
-   "staffed": 6.9,
-   "state": "working",
-   "step": 3,
-   "surface": [
-    "project"
-   ],
-   "worked": 2.4
-  },
-  {
    "agent": "architect",
    "card": "application-join",
    "machine": 0.2,
@@ -29,6 +9,16 @@
    "staffed": 1.2,
    "state": "finished",
    "worked": 6.5
+  },
+  {
+   "agent": "axle",
+   "card": "docker-delivery",
+   "machine": 0.1,
+   "minutes_ago": 0.0,
+   "minutes_in_hand": 2.5,
+   "staffed": 6.9,
+   "state": "finished",
+   "worked": 2.4
   },
   {
    "agent": "stencil",
@@ -59,9 +49,7 @@
   "commit": "180675b4ac6f44e4c243b26f0484a9d22c4a1887",
   "subject": "project: Compose runs durable PostgreSQL and the enterprise application with main-only integration CI"
  },
- "working": [
-  "axle"
- ],
- "written": 1797116969.2,
+ "working": [],
+ "written": 1797116969.3,
  "written_at": "2026-12-12 23:09:29 UTC"
 }
