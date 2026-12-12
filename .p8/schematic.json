@@ -1,0 +1,273 @@
+{
+  "name": "freightline",
+  "package": "freightline",
+  "about": "This file is the source. Boxes are modules, arrows are allowed dependencies. Nothing may import across a missing arrow. NO PATTERNS. Every tracked file belongs to exactly one module: the module lists the file by its full path in files, or the file sits under one of the module's homes, and a listed file wins over a home. A built module owns its implementation folder freightline/<module>/_impl and its test folder tests/<module>, and nothing else. The module contracts belongs to the design stage: it lists every interface.py, every test_contract.py and every package marker by full path, and its home is fakes. So an interface and its implementation are never in the same module, and the agent that builds a module cannot commit a change to its contract, its fake or its gating tests. The module app belongs to the join stage: the composition root and the acceptance tests. The module project holds this folder and the README. A card names modules in surface and its box is exactly those modules. No box is written by hand.",
+  "status": "draft, not signed off",
+  "modules": [
+    {
+      "id": "utilities",
+      "name": "Utilities",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "UTI",
+      "table": null,
+      "homes": [
+        "freightline/utilities/_impl",
+        "tests/utilities"
+      ],
+      "files": []
+    },
+    {
+      "id": "identity",
+      "name": "Identity",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "IDE",
+      "table": null,
+      "homes": [
+        "freightline/identity/_impl",
+        "tests/identity"
+      ],
+      "files": []
+    },
+    {
+      "id": "telemetry",
+      "name": "Telemetry",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "TEL",
+      "table": null,
+      "homes": [
+        "freightline/telemetry/_impl",
+        "tests/telemetry"
+      ],
+      "files": []
+    },
+    {
+      "id": "repository",
+      "name": "Repository",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "REP",
+      "table": null,
+      "homes": [
+        "freightline/repository/_impl",
+        "tests/repository"
+      ],
+      "files": []
+    },
+    {
+      "id": "shipments",
+      "name": "Shipments",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "SHI",
+      "table": null,
+      "homes": [
+        "freightline/shipments/_impl",
+        "tests/shipments"
+      ],
+      "files": []
+    },
+    {
+      "id": "incidents",
+      "name": "Incidents",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "INC",
+      "table": null,
+      "homes": [
+        "freightline/incidents/_impl",
+        "tests/incidents"
+      ],
+      "files": []
+    },
+    {
+      "id": "approvals",
+      "name": "Approvals",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "APP",
+      "table": null,
+      "homes": [
+        "freightline/approvals/_impl",
+        "tests/approvals"
+      ],
+      "files": []
+    },
+    {
+      "id": "api",
+      "name": "Api",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "API",
+      "table": null,
+      "homes": [
+        "freightline/api/_impl",
+        "tests/api"
+      ],
+      "files": []
+    },
+    {
+      "id": "console",
+      "name": "Console",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "CON2",
+      "table": null,
+      "homes": [
+        "freightline/console/_impl",
+        "tests/console"
+      ],
+      "files": []
+    },
+    {
+      "id": "contracts",
+      "name": "Contracts",
+      "layer": "group",
+      "tier": null,
+      "prefix": "CON",
+      "table": null,
+      "homes": [
+        "fakes"
+      ],
+      "files": [
+        "freightline/utilities/__init__.py",
+        "freightline/utilities/interface.py",
+        "freightline/identity/__init__.py",
+        "freightline/identity/interface.py",
+        "freightline/telemetry/__init__.py",
+        "freightline/telemetry/interface.py",
+        "freightline/repository/__init__.py",
+        "freightline/repository/interface.py",
+        "freightline/shipments/__init__.py",
+        "freightline/shipments/interface.py",
+        "freightline/incidents/__init__.py",
+        "freightline/incidents/interface.py",
+        "freightline/approvals/__init__.py",
+        "freightline/approvals/interface.py",
+        "freightline/api/__init__.py",
+        "freightline/api/interface.py",
+        "freightline/console/__init__.py",
+        "freightline/console/interface.py",
+        "tests/utilities/test_contract.py",
+        "tests/identity/test_contract.py",
+        "tests/telemetry/test_contract.py",
+        "tests/repository/test_contract.py",
+        "tests/shipments/test_contract.py",
+        "tests/incidents/test_contract.py",
+        "tests/approvals/test_contract.py",
+        "tests/api/test_contract.py",
+        "tests/console/test_contract.py",
+        "tests/__init__.py",
+        "tests/util.py"
+      ]
+    },
+    {
+      "id": "app",
+      "name": "Composition root",
+      "layer": "composition",
+      "tier": null,
+      "prefix": "ACC",
+      "table": null,
+      "homes": [
+        "tests/acceptance"
+      ],
+      "files": [
+        "freightline/__init__.py",
+        "freightline/app.py"
+      ]
+    },
+    {
+      "id": "project",
+      "name": "Project",
+      "layer": "group",
+      "tier": null,
+      "prefix": "PRJ",
+      "table": null,
+      "homes": [
+        ".p8",
+        "tests/project"
+      ],
+      "files": [
+        ".gitignore",
+        "README.md"
+      ]
+    }
+  ],
+  "arrows": [],
+  "cards": [
+    {
+      "id": "utilities",
+      "module": "utilities",
+      "title": "Build utilities",
+      "surface": [
+        "utilities"
+      ]
+    },
+    {
+      "id": "identity",
+      "module": "identity",
+      "title": "Build identity",
+      "surface": [
+        "identity"
+      ]
+    },
+    {
+      "id": "telemetry",
+      "module": "telemetry",
+      "title": "Build telemetry",
+      "surface": [
+        "telemetry"
+      ]
+    },
+    {
+      "id": "repository",
+      "module": "repository",
+      "title": "Build repository",
+      "surface": [
+        "repository"
+      ]
+    },
+    {
+      "id": "shipments",
+      "module": "shipments",
+      "title": "Build shipments",
+      "surface": [
+        "shipments"
+      ]
+    },
+    {
+      "id": "incidents",
+      "module": "incidents",
+      "title": "Build incidents",
+      "surface": [
+        "incidents"
+      ]
+    },
+    {
+      "id": "approvals",
+      "module": "approvals",
+      "title": "Build approvals",
+      "surface": [
+        "approvals"
+      ]
+    },
+    {
+      "id": "api",
+      "module": "api",
+      "title": "Build api",
+      "surface": [
+        "api"
+      ]
+    },
+    {
+      "id": "console",
+      "module": "console",
+      "title": "Build console",
+      "surface": [
+        "console"
+      ]
+    }
+  ]
+}

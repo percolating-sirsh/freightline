@@ -1,0 +1,44 @@
+{
+  "delivery": {
+    "pull_requests": true,
+    "merge": "rebase"
+  },
+  "testing": {
+    "mode": "after-interfaces",
+    "local_budget_secs": 60,
+    "cap_per_surface": 6
+  },
+  "verify": {
+    "commands": [
+      "python3 -B -m pytest -q -p no:cacheprovider tests"
+    ],
+    "on_commit": true
+  },
+  "edit": {
+    "in_place": "flag"
+  },
+  "quality": {
+    "typed": true,
+    "max_function_lines": 40,
+    "max_branches": 10,
+    "max_file_lines": 300,
+    "uncapped_kinds": [
+      "json",
+      "lock"
+    ]
+  },
+  "verification": {
+    "agent": true
+  },
+  "flow": {
+    "agents": 10,
+    "card_minutes": 10,
+    "lease_minutes": 25
+  },
+  "process": {
+    "max_rules": 25,
+    "max_skills": 12,
+    "max_philosophy_lines": 100,
+    "max_skill_lines": 60
+  }
+}
