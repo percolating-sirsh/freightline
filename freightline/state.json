@@ -24,9 +24,9 @@
    "agent": "architect",
    "card": "application-join",
    "claimed": 1797116474.766,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -38,15 +38,15 @@
    "surface": [
     "app"
    ],
-   "worked": 0.2
+   "worked": 0.3
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 1.9,
+   "last_sign_minutes_ago": 2.0,
    "machine": 0.0,
-   "minutes_in_hand": 1.9,
+   "minutes_in_hand": 2.0,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -58,7 +58,7 @@
    "surface": [
     "repository"
    ],
-   "worked": 1.9
+   "worked": 2.0
   }
  ],
  "faults": [
@@ -84,6 +84,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116487.4,
- "written_at": "2026-12-12 23:01:27 UTC"
+ "written": 1797116490.2,
+ "written_at": "2026-12-12 23:01:30 UTC"
 }
