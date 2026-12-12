@@ -1,0 +1,10 @@
+{
+ "id": "console",
+ "module": "console",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "console"
+ ],
+ "title": "Build console"
+}
