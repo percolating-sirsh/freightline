@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "api",
    "note": null,
@@ -18,15 +18,15 @@
    "surface": [
     "api"
    ],
-   "worked": 0.0
+   "worked": 0.2
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 0.3,
+   "last_sign_minutes_ago": 0.5,
    "machine": 0.0,
-   "minutes_in_hand": 0.3,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -38,37 +38,41 @@
    "surface": [
     "repository"
    ],
-   "worked": 0.3
+   "worked": 0.5
   },
   {
    "agent": "architect",
    "card": "shipments",
    "machine": 0.0,
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "staffed": 8.3,
    "state": "finished",
    "worked": 0.2
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card application-join is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 6.4
+  "oldest_minutes": 6.6
  },
- "open_unheld": [],
+ "open_unheld": [
+  "application-join"
+ ],
  "processors": 10,
  "project": "freightline",
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "ef67d5fca93b1f2fd8943263769c6adc27fdd4bd",
-  "subject": "shipments: manifest and detail remain scoped to the authenticated tenant"
+  "commit": "9dda148c43d414c762a1ffc7fda857650139fefb",
+  "subject": "card: Freightline composes injectable domains and database lifecycle into one runnable application"
  },
  "working": [
   "axle",
   "stencil"
  ],
- "written": 1797116392.5,
- "written_at": "2026-12-12 22:59:52 UTC"
+ "written": 1797116404.2,
+ "written_at": "2026-12-12 23:00:04 UTC"
 }
