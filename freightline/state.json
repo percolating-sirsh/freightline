@@ -4,7 +4,7 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 0.3,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 6.3,
    "minutes_left": null,
@@ -66,7 +66,7 @@
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 5.2
+  "oldest_minutes": 5.3
  },
  "open_unheld": [],
  "processors": 10,
@@ -82,6 +82,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116323.8,
- "written_at": "2026-12-12 22:58:43 UTC"
+ "written": 1797116324.5,
+ "written_at": "2026-12-12 22:58:44 UTC"
 }
