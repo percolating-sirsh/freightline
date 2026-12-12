@@ -4,9 +4,9 @@
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -18,13 +18,33 @@
    "surface": [
     "repository"
    ],
-   "worked": 0.1
+   "worked": 0.2
+  },
+  {
+   "agent": "architect",
+   "card": "shipments",
+   "claimed": 1797116380.627,
+   "last_sign_minutes_ago": 0.0,
+   "machine": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "shipments",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 8.3,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "shipments"
+   ],
+   "worked": 0.0
   },
   {
    "agent": "stencil",
    "card": "console",
    "machine": 0.0,
-   "minutes_ago": 0.8,
+   "minutes_ago": 0.9,
    "minutes_in_hand": 6.4,
    "staffed": 1.0,
    "state": "finished",
@@ -34,7 +54,7 @@
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 6.1
+  "oldest_minutes": 6.2
  },
  "open_unheld": [],
  "processors": 10,
@@ -46,8 +66,9 @@
   "subject": "telemetry: bounded request records omit query strings and validate correlation identifiers"
  },
  "working": [
+  "architect",
   "axle"
  ],
- "written": 1797116377.3,
- "written_at": "2026-12-12 22:59:37 UTC"
+ "written": 1797116380.6,
+ "written_at": "2026-12-12 22:59:40 UTC"
 }

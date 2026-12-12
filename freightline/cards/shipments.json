@@ -1,8 +1,8 @@
 {
  "id": "shipments",
  "module": "shipments",
- "owner": null,
- "status": "parked",
+ "owner": "architect",
+ "status": "doing",
  "surface": [
   "shipments"
  ],
