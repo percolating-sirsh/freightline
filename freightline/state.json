@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": 0.7,
+   "last_sign_minutes_ago": 0.8,
    "machine": 0.0,
-   "minutes_in_hand": 1.1,
+   "minutes_in_hand": 1.2,
    "minutes_left": null,
    "module": "api",
    "note": "Claimed API; confirmed protocols and HTTP schemas; implementing secure cookie and error boundary",
@@ -18,7 +18,7 @@
    "surface": [
     "api"
    ],
-   "worked": 1.1
+   "worked": 1.2
   },
   {
    "agent": "architect",
@@ -26,7 +26,7 @@
    "claimed": 1797116459.675,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "approvals",
    "note": null,
@@ -38,7 +38,7 @@
    "surface": [
     "approvals"
    ],
-   "worked": 0.0
+   "worked": 0.1
   },
   {
    "agent": "axle",
@@ -67,7 +67,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 7.5
+  "oldest_minutes": 7.6
  },
  "open_unheld": [
   "application-join",
@@ -86,6 +86,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116459.7,
- "written_at": "2026-12-12 23:00:59 UTC"
+ "written": 1797116463.6,
+ "written_at": "2026-12-12 23:01:03 UTC"
 }
