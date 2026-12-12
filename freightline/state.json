@@ -4,7 +4,7 @@
    "agent": "architect",
    "card": "enterprise-contracts",
    "machine": 0.1,
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.8,
    "minutes_in_hand": 1.6,
    "staffed": 18.3,
    "state": "finished",
@@ -14,7 +14,7 @@
    "agent": "axle",
    "card": "docker-delivery",
    "machine": 0.1,
-   "minutes_ago": 2.5,
+   "minutes_ago": 2.8,
    "minutes_in_hand": 2.5,
    "staffed": 6.9,
    "state": "finished",
@@ -24,7 +24,7 @@
    "agent": "stencil",
    "card": "console-review",
    "machine": 0.0,
-   "minutes_ago": 3.5,
+   "minutes_ago": 3.8,
    "minutes_in_hand": 1.8,
    "staffed": 4.9,
    "state": "finished",
@@ -46,6 +46,6 @@
   "subject": "contracts: completed providers and readiness remain verifiable without skipped implementations"
  },
  "working": [],
- "written": 1797117118.3,
- "written_at": "2026-12-12 23:11:58 UTC"
+ "written": 1797117138.6,
+ "written_at": "2026-12-12 23:12:18 UTC"
 }
