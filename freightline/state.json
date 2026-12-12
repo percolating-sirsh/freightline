@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 5.1,
+   "minutes_in_hand": 5.2,
    "minutes_left": null,
    "module": "api",
    "note": "Claimed API; confirmed protocols and HTTP schemas; implementing secure cookie and error boundary",
@@ -24,9 +24,9 @@
    "agent": "architect",
    "card": "application-join",
    "claimed": 1797116474.766,
-   "last_sign_minutes_ago": 0.9,
+   "last_sign_minutes_ago": 1.0,
    "machine": 0.0,
-   "minutes_in_hand": 3.7,
+   "minutes_in_hand": 3.8,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -38,15 +38,15 @@
    "surface": [
     "app"
    ],
-   "worked": 3.7
+   "worked": 3.8
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 5.4,
+   "last_sign_minutes_ago": 5.5,
    "machine": 0.0,
-   "minutes_in_hand": 5.4,
+   "minutes_in_hand": 5.5,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -58,7 +58,7 @@
    "surface": [
     "repository"
    ],
-   "worked": 5.4
+   "worked": 5.5
   }
  ],
  "faults": [
@@ -66,8 +66,8 @@
   "fault line: 1 need on freightline/utilities/interface.py, in the module contracts, which nobody holds, unclaimed for 11 minutes, past the 10 of flow.card_minutes. Asked by axle. Take it: p8 take freightline/utilities/interface.py --agent <you>"
  ],
  "needs_unclaimed": {
-  "count": 4,
-  "oldest_minutes": 11.5
+  "count": 5,
+  "oldest_minutes": 11.6
  },
  "open_unheld": [],
  "processors": 10,
@@ -83,6 +83,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116697.7,
- "written_at": "2026-12-12 23:04:57 UTC"
+ "written": 1797116703.3,
+ "written_at": "2026-12-12 23:05:03 UTC"
 }
