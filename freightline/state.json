@@ -45,21 +45,11 @@
   {
    "agent": "axle",
    "card": "utilities",
-   "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
+   "minutes_ago": 0.0,
    "minutes_in_hand": 5.0,
-   "minutes_left": null,
-   "module": "utilities",
-   "note": "UTC and exact cents checks passed; waiting live clause commit",
-   "of": 4,
-   "reason": "its need on freightline/utilities/interface.py is unanswered",
    "staffed": 1.2,
-   "state": "working",
-   "step": 3,
-   "surface": [
-    "utilities"
-   ],
+   "state": "finished",
    "worked": 5.0
   }
  ],
@@ -79,9 +69,8 @@
  },
  "working": [
   "architect",
-  "axle",
   "stencil"
  ],
- "written": 1797116252.8,
- "written_at": "2026-12-12 22:57:32 UTC"
+ "written": 1797116253.1,
+ "written_at": "2026-12-12 22:57:33 UTC"
 }
