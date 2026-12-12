@@ -1,0 +1,10 @@
+{
+ "path": "freightline/console/_impl/static/api.js",
+ "taken": {
+  "1797116499.563|coordinator": {
+   "at": 1797116804.397,
+   "by": "stencil",
+   "card": "console-review"
+  }
+ }
+}
