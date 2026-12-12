@@ -4,7 +4,7 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 1.5,
+   "last_sign_minutes_ago": 1.6,
    "machine": 0.0,
    "minutes_in_hand": 2.9,
    "minutes_left": null,
@@ -46,7 +46,7 @@
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 1.5,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 2.7,
    "minutes_left": null,
@@ -98,6 +98,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116116.5,
- "written_at": "2026-12-12 22:55:16 UTC"
+ "written": 1797116118.4,
+ "written_at": "2026-12-12 22:55:18 UTC"
 }
