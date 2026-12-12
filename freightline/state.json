@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 3.6,
+   "last_sign_minutes_ago": 3.7,
    "machine": 0.0,
-   "minutes_in_hand": 4.9,
+   "minutes_in_hand": 5.1,
    "minutes_left": null,
    "module": "console",
    "note": "Claimed console; recorded API need and reading signed visual contract before building",
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": 4.9
+   "worked": 5.1
   },
   {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.4,
+   "last_sign_minutes_ago": 0.6,
    "machine": 0.0,
-   "minutes_in_hand": 5.2,
+   "minutes_in_hand": 5.4,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,15 +40,15 @@
     "project",
     "app"
    ],
-   "worked": 5.2
+   "worked": 5.4
   },
   {
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 2.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 4.7,
+   "minutes_in_hand": 4.9,
    "minutes_left": null,
    "module": "utilities",
    "note": "UTC and exact cents checks passed; waiting live clause commit",
@@ -60,13 +60,13 @@
    "surface": [
     "utilities"
    ],
-   "worked": 4.7
+   "worked": 4.9
   }
  ],
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 3.8
+  "oldest_minutes": 4.0
  },
  "open_unheld": [],
  "processors": 10,
@@ -74,14 +74,14 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "c8dad7f97205303ac5f81c6edd1925b77e002cb8",
-  "subject": "contracts: Freightline separates tenant operations and auditable monetary decisions"
+  "commit": "c95d16b60bb838702a759d709f6f78d375bb3a7a",
+  "subject": "utilities: money keeps every minor unit and clocks report aware UTC"
  },
  "working": [
   "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116239.0,
- "written_at": "2026-12-12 22:57:18 UTC"
+ "written": 1797116249.4,
+ "written_at": "2026-12-12 22:57:29 UTC"
 }
