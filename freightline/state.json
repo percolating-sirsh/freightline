@@ -4,9 +4,9 @@
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -18,7 +18,7 @@
    "surface": [
     "repository"
    ],
-   "worked": 0.2
+   "worked": 0.3
   },
   {
    "agent": "architect",
@@ -44,7 +44,7 @@
    "agent": "stencil",
    "card": "console",
    "machine": 0.0,
-   "minutes_ago": 0.9,
+   "minutes_ago": 1.0,
    "minutes_in_hand": 6.4,
    "staffed": 1.0,
    "state": "finished",
@@ -54,7 +54,7 @@
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 6.2
+  "oldest_minutes": 6.3
  },
  "open_unheld": [],
  "processors": 10,
@@ -62,13 +62,13 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "574254bb77c3e9a0b9216b59c1f5d4e7cdcde63b",
-  "subject": "telemetry: bounded request records omit query strings and validate correlation identifiers"
+  "commit": "ef67d5fca93b1f2fd8943263769c6adc27fdd4bd",
+  "subject": "shipments: manifest and detail remain scoped to the authenticated tenant"
  },
  "working": [
   "architect",
   "axle"
  ],
- "written": 1797116384.2,
- "written_at": "2026-12-12 22:59:44 UTC"
+ "written": 1797116388.3,
+ "written_at": "2026-12-12 22:59:48 UTC"
 }
