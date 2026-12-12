@@ -404,6 +404,15 @@
         "project"
       ],
       "accept": "Compose app and database healthy; main CI uses isolated PostgreSQL; documented one-command startup and local demo limitations"
+    },
+    {
+      "id": "console-review",
+      "module": "console",
+      "title": "Freightline console reflects UTC and valid workflow transitions across responsive screens",
+      "surface": [
+        "console"
+      ],
+      "accept": "UTC dates, accurate search hint, valid resolved states, desktop and mobile review with real API workflows"
     }
   ]
 }
