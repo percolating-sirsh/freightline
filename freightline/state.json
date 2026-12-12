@@ -26,7 +26,7 @@
    "claimed": 1797116380.627,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "shipments",
    "note": null,
@@ -38,7 +38,7 @@
    "surface": [
     "shipments"
    ],
-   "worked": 0.0
+   "worked": 0.1
   },
   {
    "agent": "stencil",
@@ -69,6 +69,6 @@
   "architect",
   "axle"
  ],
- "written": 1797116380.6,
- "written_at": "2026-12-12 22:59:40 UTC"
+ "written": 1797116384.2,
+ "written_at": "2026-12-12 22:59:44 UTC"
 }
