@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "api",
    "note": null,
@@ -18,15 +18,15 @@
    "surface": [
     "api"
    ],
-   "worked": 0.2
+   "worked": 0.3
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 0.5,
+   "last_sign_minutes_ago": 0.6,
    "machine": 0.0,
-   "minutes_in_hand": 0.5,
+   "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -38,7 +38,7 @@
    "surface": [
     "repository"
    ],
-   "worked": 0.5
+   "worked": 0.6
   },
   {
    "agent": "architect",
@@ -52,27 +52,29 @@
   }
  ],
  "faults": [
-  "fault line: the card application-join is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card application-join is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card docker-delivery is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 2,
   "oldest_minutes": 6.6
  },
  "open_unheld": [
-  "application-join"
+  "application-join",
+  "docker-delivery"
  ],
  "processors": 10,
  "project": "freightline",
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "9dda148c43d414c762a1ffc7fda857650139fefb",
-  "subject": "card: Freightline composes injectable domains and database lifecycle into one runnable application"
+  "commit": "a2f348410afd6dfd436a30470572ba33789a39b6",
+  "subject": "card: Freightline runs its application and durable PostgreSQL through Docker Compose with reproducible main CI"
  },
  "working": [
   "axle",
   "stencil"
  ],
- "written": 1797116404.2,
- "written_at": "2026-12-12 23:00:04 UTC"
+ "written": 1797116407.2,
+ "written_at": "2026-12-12 23:00:07 UTC"
 }
