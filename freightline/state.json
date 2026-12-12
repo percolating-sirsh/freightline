@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
-   "minutes_in_hand": 5.7,
+   "minutes_in_hand": 5.8,
    "minutes_left": null,
    "module": "console",
    "note": "Terminal layout and all API-backed workflows implemented in scratch; checking contracts",
@@ -18,13 +18,13 @@
    "surface": [
     "console"
    ],
-   "worked": 5.7
+   "worked": 5.8
   },
   {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": -0.0,
    "machine": 0.0,
    "minutes_in_hand": 6.0,
    "minutes_left": null,
@@ -40,7 +40,7 @@
     "project",
     "app"
    ],
-   "worked": 5.9
+   "worked": 6.0
   },
   {
    "agent": "axle",
@@ -66,7 +66,7 @@
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 4.6
+  "oldest_minutes": 4.7
  },
  "open_unheld": [],
  "processors": 10,
@@ -74,14 +74,14 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "c95d16b60bb838702a759d709f6f78d375bb3a7a",
-  "subject": "utilities: money keeps every minor unit and clocks report aware UTC"
+  "commit": "2ad36ce615a59369cebd55d00b145ddcb3996ea3",
+  "subject": "contracts: terminal mockup records coordinator design acceptance under delegated scope"
  },
  "working": [
   "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116285.2,
- "written_at": "2026-12-12 22:58:05 UTC"
+ "written": 1797116289.0,
+ "written_at": "2026-12-12 22:58:09 UTC"
 }
