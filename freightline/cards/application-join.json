@@ -2,8 +2,8 @@
  "accept": "Real FastAPI app serves console and authenticated workflows against PostgreSQL; lifecycle closes resources",
  "id": "application-join",
  "module": "app",
- "owner": null,
- "status": "open",
+ "owner": "architect",
+ "status": "doing",
  "surface": [
   "app"
  ],
