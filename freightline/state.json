@@ -26,7 +26,7 @@
    "claimed": 1797116414.317,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "incidents",
    "note": null,
@@ -38,15 +38,15 @@
    "surface": [
     "incidents"
    ],
-   "worked": 0.0
+   "worked": 0.1
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 0.7,
+   "last_sign_minutes_ago": 0.8,
    "machine": 0.0,
-   "minutes_in_hand": 0.7,
+   "minutes_in_hand": 0.8,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -58,7 +58,7 @@
    "surface": [
     "repository"
    ],
-   "worked": 0.7
+   "worked": 0.8
   }
  ],
  "faults": [
@@ -67,7 +67,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 6.7
+  "oldest_minutes": 6.8
  },
  "open_unheld": [
   "application-join",
@@ -86,6 +86,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116414.3,
- "written_at": "2026-12-12 23:00:14 UTC"
+ "written": 1797116417.9,
+ "written_at": "2026-12-12 23:00:17 UTC"
 }
