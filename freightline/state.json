@@ -6,7 +6,7 @@
    "claimed": 1797115943.696,
    "last_sign_minutes_ago": 1.5,
    "machine": 0.0,
-   "minutes_in_hand": 2.8,
+   "minutes_in_hand": 2.9,
    "minutes_left": null,
    "module": "console",
    "note": "Claimed console; recorded API need and reading signed visual contract before building",
@@ -18,7 +18,7 @@
    "surface": [
     "console"
    ],
-   "worked": 2.8
+   "worked": 2.9
   },
   {
    "agent": "architect",
@@ -26,7 +26,7 @@
    "claimed": 1797115927.06,
    "last_sign_minutes_ago": 0.5,
    "machine": 0.0,
-   "minutes_in_hand": 3.1,
+   "minutes_in_hand": 3.2,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,13 +40,13 @@
     "project",
     "app"
    ],
-   "worked": 3.1
+   "worked": 3.2
   },
   {
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 1.4,
+   "last_sign_minutes_ago": 1.5,
    "machine": 0.0,
    "minutes_in_hand": 2.7,
    "minutes_left": null,
@@ -74,7 +74,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 1.7
+  "oldest_minutes": 1.8
  },
  "open_unheld": [
   "api",
@@ -98,6 +98,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116113.9,
- "written_at": "2026-12-12 22:55:13 UTC"
+ "written": 1797116116.5,
+ "written_at": "2026-12-12 22:55:16 UTC"
 }
