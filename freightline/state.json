@@ -1,6 +1,26 @@
 {
  "agents": [
   {
+   "agent": "stencil",
+   "card": "api",
+   "claimed": 1797116391.796,
+   "last_sign_minutes_ago": 0.0,
+   "machine": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "api",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 8.5,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "api"
+   ],
+   "worked": 0.0
+  },
+  {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
@@ -24,9 +44,9 @@
    "agent": "architect",
    "card": "shipments",
    "claimed": 1797116380.627,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "shipments",
    "note": null,
@@ -38,23 +58,13 @@
    "surface": [
     "shipments"
    ],
-   "worked": 0.1
-  },
-  {
-   "agent": "stencil",
-   "card": "console",
-   "machine": 0.0,
-   "minutes_ago": 1.0,
-   "minutes_in_hand": 6.4,
-   "staffed": 1.0,
-   "state": "finished",
-   "worked": 6.4
+   "worked": 0.2
   }
  ],
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 6.3
+  "oldest_minutes": 6.4
  },
  "open_unheld": [],
  "processors": 10,
@@ -67,8 +77,9 @@
  },
  "working": [
   "architect",
-  "axle"
+  "axle",
+  "stencil"
  ],
- "written": 1797116388.6,
- "written_at": "2026-12-12 22:59:48 UTC"
+ "written": 1797116391.8,
+ "written_at": "2026-12-12 22:59:51 UTC"
 }
