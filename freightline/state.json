@@ -4,7 +4,7 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
    "minutes_in_hand": 6.4,
    "minutes_left": null,
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": 6.3
+   "worked": 6.4
   },
   {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.6,
+   "last_sign_minutes_ago": 0.7,
    "machine": 0.0,
-   "minutes_in_hand": 6.6,
+   "minutes_in_hand": 6.7,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,15 +40,15 @@
     "project",
     "app"
    ],
-   "worked": 6.6
+   "worked": 6.7
   },
   {
    "agent": "axle",
    "card": "identity",
    "claimed": 1797116256.32,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": -0.0,
    "machine": 0.0,
-   "minutes_in_hand": 1.1,
+   "minutes_in_hand": 1.2,
    "minutes_left": null,
    "module": "identity",
    "note": "Salted passwords and signed tenant sessions pass tamper checks",
@@ -60,7 +60,7 @@
    "surface": [
     "identity"
    ],
-   "worked": 1.1
+   "worked": 1.2
   }
  ],
  "faults": [],
@@ -74,14 +74,14 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "495c4528087041f4e3033d191ca7d5c3beef42d9",
-  "subject": "console: freight operators inspect shipments and act through authenticated enterprise workflows"
+  "commit": "f7f9183b08f45afe8e9f1124e4302f3f1a9aa8a3",
+  "subject": "identity: tenant roles are authenticated through salted credentials and expiring signed sessions"
  },
  "working": [
   "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116324.8,
- "written_at": "2026-12-12 22:58:44 UTC"
+ "written": 1797116328.4,
+ "written_at": "2026-12-12 22:58:48 UTC"
 }
