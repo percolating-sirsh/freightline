@@ -24,7 +24,7 @@
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 6.0,
    "minutes_left": null,
@@ -82,6 +82,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116289.0,
+ "written": 1797116289.3,
  "written_at": "2026-12-12 22:58:09 UTC"
 }
