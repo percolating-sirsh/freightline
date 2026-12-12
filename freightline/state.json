@@ -4,29 +4,29 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": -0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 1.1,
    "minutes_left": null,
    "module": "console",
    "note": null,
    "of": null,
-   "reason": null,
+   "reason": "its need on freightline/console/interface.py is unanswered",
    "staffed": 1.0,
-   "state": "working",
+   "state": "blocked",
    "step": null,
    "surface": [
     "console"
    ],
-   "worked": 0.2
+   "worked": 1.1
   },
   {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.5,
+   "last_sign_minutes_ago": 1.4,
    "machine": 0.0,
-   "minutes_in_hand": 0.5,
+   "minutes_in_hand": 1.4,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,15 +40,15 @@
     "project",
     "app"
    ],
-   "worked": 0.5
+   "worked": 1.4
   },
   {
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.9,
    "machine": 0.0,
-   "minutes_in_hand": -0.0,
+   "minutes_in_hand": 0.9,
    "minutes_left": null,
    "module": "utilities",
    "note": null,
@@ -60,7 +60,7 @@
    "surface": [
     "utilities"
    ],
-   "worked": -0.0
+   "worked": 0.9
   }
  ],
  "faults": [
@@ -73,8 +73,8 @@
   "fault line: the card telemetry is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
-  "count": 0,
-  "oldest_minutes": null
+  "count": 1,
+  "oldest_minutes": -0.0
  },
  "open_unheld": [
   "api",
@@ -95,9 +95,8 @@
  },
  "working": [
   "architect",
-  "axle",
-  "stencil"
+  "axle"
  ],
- "written": 1797115954.7,
- "written_at": "2026-12-12 22:52:34 UTC"
+ "written": 1797116009.5,
+ "written_at": "2026-12-12 22:53:29 UTC"
 }
