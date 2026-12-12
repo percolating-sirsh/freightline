@@ -6,7 +6,7 @@
    "claimed": 1797115943.696,
    "last_sign_minutes_ago": 3.1,
    "machine": 0.0,
-   "minutes_in_hand": 4.4,
+   "minutes_in_hand": 4.5,
    "minutes_left": null,
    "module": "console",
    "note": "Claimed console; recorded API need and reading signed visual contract before building",
@@ -18,7 +18,7 @@
    "surface": [
     "console"
    ],
-   "worked": 4.4
+   "worked": 4.5
   },
   {
    "agent": "architect",
@@ -48,7 +48,7 @@
    "claimed": 1797115954.731,
    "last_sign_minutes_ago": 1.5,
    "machine": 0.0,
-   "minutes_in_hand": 4.2,
+   "minutes_in_hand": 4.3,
    "minutes_left": null,
    "module": "utilities",
    "note": "UTC and exact cents checks passed; waiting live clause commit",
@@ -60,38 +60,36 @@
    "surface": [
     "utilities"
    ],
-   "worked": 4.2
+   "worked": 4.3
   }
  ],
  "faults": [
   "fault line: the card api is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card approvals is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card incidents is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card shipments is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card incidents is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 3.3
+  "oldest_minutes": 3.4
  },
  "open_unheld": [
   "api",
   "approvals",
-  "incidents",
-  "shipments"
+  "incidents"
  ],
  "processors": 10,
  "project": "freightline",
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "9bb4f9b50a0c8977aceef438d3283e082af6ff9f",
-  "subject": "card: Freightline defines tenant-safe enterprise workflows and a freight-terminal visual language"
+  "commit": "c8dad7f97205303ac5f81c6edd1925b77e002cb8",
+  "subject": "contracts: Freightline separates tenant operations and auditable monetary decisions"
  },
  "working": [
   "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116209.2,
- "written_at": "2026-12-12 22:56:49 UTC"
+ "written": 1797116211.5,
+ "written_at": "2026-12-12 22:56:51 UTC"
 }

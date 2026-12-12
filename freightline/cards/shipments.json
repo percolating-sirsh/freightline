@@ -2,7 +2,7 @@
  "id": "shipments",
  "module": "shipments",
  "owner": null,
- "status": "open",
+ "status": "parked",
  "surface": [
   "shipments"
  ],
