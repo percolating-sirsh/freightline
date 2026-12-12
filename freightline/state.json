@@ -6,7 +6,7 @@
    "claimed": 1797116991.83,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -45,8 +45,8 @@
  ],
  "faults": [],
  "needs_unclaimed": {
-  "count": 1,
-  "oldest_minutes": 4.9
+  "count": 0,
+  "oldest_minutes": null
  },
  "open_unheld": [],
  "processors": 10,
@@ -60,6 +60,6 @@
  "working": [
   "architect"
  ],
- "written": 1797116997.9,
- "written_at": "2026-12-12 23:09:57 UTC"
+ "written": 1797117000.9,
+ "written_at": "2026-12-12 23:10:00 UTC"
 }

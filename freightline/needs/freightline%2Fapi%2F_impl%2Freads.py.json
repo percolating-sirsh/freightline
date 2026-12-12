@@ -1,0 +1,10 @@
+{
+ "path": "freightline/api/_impl/reads.py",
+ "taken": {
+  "1797116703.305|coordinator": {
+   "at": 1797117000.919,
+   "by": "architect",
+   "card": "enterprise-contracts"
+  }
+ }
+}
