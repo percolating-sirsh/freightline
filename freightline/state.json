@@ -1,12 +1,32 @@
 {
  "agents": [
   {
+   "agent": "stencil",
+   "card": "console",
+   "claimed": 1797115943.696,
+   "last_sign_minutes_ago": -0.0,
+   "machine": 0.0,
+   "minutes_in_hand": -0.0,
+   "minutes_left": null,
+   "module": "console",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 1.0,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "console"
+   ],
+   "worked": -0.0
+  },
+  {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -20,13 +40,12 @@
     "project",
     "app"
    ],
-   "worked": 0.0
+   "worked": 0.3
   }
  ],
  "faults": [
   "fault line: the card api is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card approvals is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card console is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card identity is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card incidents is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card repository is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
@@ -41,7 +60,6 @@
  "open_unheld": [
   "api",
   "approvals",
-  "console",
   "identity",
   "incidents",
   "repository",
@@ -58,8 +76,9 @@
   "subject": "card: Freightline defines tenant-safe enterprise workflows and a freight-terminal visual language"
  },
  "working": [
-  "architect"
+  "architect",
+  "stencil"
  ],
- "written": 1797115927.1,
- "written_at": "2026-12-12 22:52:07 UTC"
+ "written": 1797115943.7,
+ "written_at": "2026-12-12 22:52:23 UTC"
 }

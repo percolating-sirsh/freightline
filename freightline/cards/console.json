@@ -1,8 +1,8 @@
 {
  "id": "console",
  "module": "console",
- "owner": null,
- "status": "open",
+ "owner": "stencil",
+ "status": "doing",
  "surface": [
   "console"
  ],
