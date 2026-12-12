@@ -1,0 +1,10 @@
+{
+ "id": "shipments",
+ "module": "shipments",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "shipments"
+ ],
+ "title": "Build shipments"
+}
