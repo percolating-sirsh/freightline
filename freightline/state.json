@@ -1,26 +1,6 @@
 {
  "agents": [
   {
-   "agent": "architect",
-   "card": "application-join",
-   "claimed": 1797116474.766,
-   "last_sign_minutes_ago": 0.6,
-   "machine": 0.2,
-   "minutes_in_hand": 6.7,
-   "minutes_left": null,
-   "module": "app",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "staffed": 1.2,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "app"
-   ],
-   "worked": 6.5
-  },
-  {
    "agent": "stencil",
    "card": "console-review",
    "claimed": 1797116798.057,
@@ -59,6 +39,16 @@
     "project"
    ],
    "worked": 0.9
+  },
+  {
+   "agent": "architect",
+   "card": "application-join",
+   "machine": 0.2,
+   "minutes_ago": 0.0,
+   "minutes_in_hand": 6.7,
+   "staffed": 1.2,
+   "state": "finished",
+   "worked": 6.5
   }
  ],
  "faults": [
@@ -80,10 +70,9 @@
   "subject": "app: real tenant workflows compose with durable PostgreSQL and managed lifecycle"
  },
  "working": [
-  "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116875.4,
+ "written": 1797116875.5,
  "written_at": "2026-12-12 23:07:55 UTC"
 }
