@@ -395,6 +395,15 @@
         "app"
       ],
       "accept": "Real FastAPI app serves console and authenticated workflows against PostgreSQL; lifecycle closes resources"
+    },
+    {
+      "id": "docker-delivery",
+      "module": "project",
+      "title": "Freightline runs its application and durable PostgreSQL through Docker Compose with reproducible main CI",
+      "surface": [
+        "project"
+      ],
+      "accept": "Compose app and database healthy; main CI uses isolated PostgreSQL; documented one-command startup and local demo limitations"
     }
   ]
 }
