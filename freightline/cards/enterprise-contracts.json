@@ -2,8 +2,8 @@
  "accept": "Typed interfaces, dependency tiers, aspect contracts, API schemas, fakes and HTML mockup define the working system",
  "id": "enterprise-contracts",
  "module": "contracts",
- "owner": null,
- "status": "open",
+ "owner": "architect",
+ "status": "doing",
  "surface": [
   "contracts",
   "project",
