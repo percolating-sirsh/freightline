@@ -4,9 +4,9 @@
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.8,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 6.8,
+   "minutes_in_hand": 7.1,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -20,15 +20,15 @@
     "project",
     "app"
    ],
-   "worked": 6.8
+   "worked": 7.1
   },
   {
    "agent": "axle",
    "card": "telemetry",
    "claimed": 1797116335.768,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "telemetry",
    "note": null,
@@ -40,13 +40,13 @@
    "surface": [
     "telemetry"
    ],
-   "worked": 0.0
+   "worked": 0.3
   },
   {
    "agent": "stencil",
    "card": "console",
    "machine": 0.0,
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.4,
    "minutes_in_hand": 6.4,
    "staffed": 1.0,
    "state": "finished",
@@ -56,7 +56,7 @@
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 5.4
+  "oldest_minutes": 5.7
  },
  "open_unheld": [],
  "processors": 10,
@@ -71,6 +71,6 @@
   "architect",
   "axle"
  ],
- "written": 1797116335.8,
- "written_at": "2026-12-12 22:58:55 UTC"
+ "written": 1797116352.1,
+ "written_at": "2026-12-12 22:59:12 UTC"
 }
