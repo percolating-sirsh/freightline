@@ -386,6 +386,15 @@
         "app"
       ],
       "accept": "Typed interfaces, dependency tiers, aspect contracts, API schemas, fakes and HTML mockup define the working system"
+    },
+    {
+      "id": "application-join",
+      "module": "app",
+      "title": "Freightline composes injectable domains and database lifecycle into one runnable application",
+      "surface": [
+        "app"
+      ],
+      "accept": "Real FastAPI app serves console and authenticated workflows against PostgreSQL; lifecycle closes resources"
     }
   ]
 }
