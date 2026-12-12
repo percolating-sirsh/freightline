@@ -13,6 +13,7 @@
   "fault line: 1 files of the module shipments were edited in place in the shared folder and never put: tests/shipments/__init__.py. Nobody holds it.",
   "fault line: 1 files of the module telemetry were edited in place in the shared folder and never put: tests/telemetry/__init__.py. Nobody holds it.",
   "fault line: 1 files of the module utilities were edited in place in the shared folder and never put: tests/utilities/__init__.py. Nobody holds it.",
+  "fault line: the card api is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card approvals is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card identity is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card incidents is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
@@ -26,6 +27,7 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "api",
   "approvals",
   "identity",
   "incidents",
@@ -43,6 +45,6 @@
   "subject": null
  },
  "working": [],
- "written": 1797115882.1,
+ "written": 1797115882.3,
  "written_at": "2026-12-12 22:51:22 UTC"
 }
