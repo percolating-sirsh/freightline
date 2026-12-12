@@ -4,9 +4,9 @@
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797116991.83,
-   "last_sign_minutes_ago": 0.0,
-   "machine": 0.0,
-   "minutes_in_hand": 1.1,
+   "last_sign_minutes_ago": -0.0,
+   "machine": 0.1,
+   "minutes_in_hand": 1.4,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -20,13 +20,13 @@
     "project",
     "app"
    ],
-   "worked": 1.0
+   "worked": 1.4
   },
   {
    "agent": "axle",
    "card": "docker-delivery",
    "machine": 0.1,
-   "minutes_ago": 1.4,
+   "minutes_ago": 1.8,
    "minutes_in_hand": 2.5,
    "staffed": 6.9,
    "state": "finished",
@@ -36,7 +36,7 @@
    "agent": "stencil",
    "card": "console-review",
    "machine": 0.0,
-   "minutes_ago": 2.4,
+   "minutes_ago": 2.8,
    "minutes_in_hand": 1.8,
    "staffed": 4.9,
    "state": "finished",
@@ -54,12 +54,12 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "180675b4ac6f44e4c243b26f0484a9d22c4a1887",
-  "subject": "project: Compose runs durable PostgreSQL and the enterprise application with main-only integration CI"
+  "commit": "079a2dbbd8746681d1e8c54db330f2335d2c6a2f",
+  "subject": "contracts: completed providers and readiness remain verifiable without skipped implementations"
  },
  "working": [
   "architect"
  ],
- "written": 1797117054.9,
- "written_at": "2026-12-12 23:10:54 UTC"
+ "written": 1797117077.6,
+ "written_at": "2026-12-12 23:11:17 UTC"
 }
