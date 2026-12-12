@@ -4,7 +4,7 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 3.1,
+   "last_sign_minutes_ago": 3.2,
    "machine": 0.0,
    "minutes_in_hand": 4.5,
    "minutes_left": null,
@@ -46,7 +46,7 @@
    "agent": "axle",
    "card": "utilities",
    "claimed": 1797115954.731,
-   "last_sign_minutes_ago": 1.5,
+   "last_sign_minutes_ago": 1.6,
    "machine": 0.0,
    "minutes_in_hand": 4.3,
    "minutes_left": null,
@@ -65,8 +65,7 @@
  ],
  "faults": [
   "fault line: the card api is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card approvals is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card incidents is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card approvals is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 2,
@@ -74,8 +73,7 @@
  },
  "open_unheld": [
   "api",
-  "approvals",
-  "incidents"
+  "approvals"
  ],
  "processors": 10,
  "project": "freightline",
@@ -90,6 +88,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116213.0,
- "written_at": "2026-12-12 22:56:52 UTC"
+ "written": 1797116215.3,
+ "written_at": "2026-12-12 22:56:55 UTC"
 }

@@ -2,7 +2,7 @@
  "id": "incidents",
  "module": "incidents",
  "owner": null,
- "status": "open",
+ "status": "parked",
  "surface": [
   "incidents"
  ],
