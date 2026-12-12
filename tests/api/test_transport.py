@@ -4,9 +4,9 @@ from fakes.repository import FakeRepository
 from tests.util import real
 
 
-def client() -> TestClient:
+def client(repository: FakeRepository | None = None) -> TestClient:
     utilities = real("utilities")()
-    repository = FakeRepository()
+    repository = repository or FakeRepository()
     app = real("api")(
         real("shipments")(repository), real("incidents")(repository),
         real("approvals")(repository), real("identity")("test-secret-long-enough-not-for-production", utilities),
@@ -44,3 +44,17 @@ def test_validation_roles_and_request_ids() -> None:
         assert browser.get("/").status_code == 200
         assert browser.get("/static/app.js").headers["content-type"].startswith("text/javascript")
         assert browser.get("/api/missing").json()["code"] == "NOT_FOUND"
+
+
+class UnavailableRepository(FakeRepository):
+    def health(self) -> bool:
+        return False
+
+
+def test_database_unavailable_is_not_ready() -> None:
+    """API-1: Readiness returns unavailable to infrastructure when database is down."""
+    with client(UnavailableRepository()) as browser:
+        result = browser.get("/api/health")
+        assert result.status_code == 503
+        assert result.json() == {"status": "unavailable", "database": False}
+        assert result.headers["x-request-id"]
