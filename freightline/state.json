@@ -4,7 +4,7 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 5.1,
    "minutes_left": null,
@@ -18,7 +18,7 @@
    "surface": [
     "api"
    ],
-   "worked": 5.0
+   "worked": 5.1
   },
   {
    "agent": "architect",
@@ -83,6 +83,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116697.3,
+ "written": 1797116697.7,
  "written_at": "2026-12-12 23:04:57 UTC"
 }
