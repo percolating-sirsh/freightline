@@ -4,9 +4,9 @@
    "agent": "architect",
    "card": "application-join",
    "claimed": 1797116474.766,
-   "last_sign_minutes_ago": 2.8,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 5.6,
+   "minutes_in_hand": 5.7,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -18,15 +18,15 @@
    "surface": [
     "app"
    ],
-   "worked": 5.6
+   "worked": 5.7
   },
   {
    "agent": "stencil",
    "card": "console-review",
    "claimed": 1797116798.057,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "console",
    "note": null,
@@ -38,15 +38,15 @@
    "surface": [
     "console"
    ],
-   "worked": 0.2
+   "worked": 0.3
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 0.4,
+   "last_sign_minutes_ago": 0.5,
    "machine": 0.1,
-   "minutes_in_hand": 7.3,
+   "minutes_in_hand": 7.4,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -58,7 +58,7 @@
    "surface": [
     "repository"
    ],
-   "worked": 7.2
+   "worked": 7.3
   }
  ],
  "faults": [
@@ -67,7 +67,7 @@
  ],
  "needs_unclaimed": {
   "count": 3,
-  "oldest_minutes": 13.3
+  "oldest_minutes": 13.4
  },
  "open_unheld": [],
  "processors": 10,
@@ -83,6 +83,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116809.6,
- "written_at": "2026-12-12 23:06:49 UTC"
+ "written": 1797116814.2,
+ "written_at": "2026-12-12 23:06:54 UTC"
 }
