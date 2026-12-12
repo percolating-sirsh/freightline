@@ -1,9 +1,11 @@
-"""Contract for Incidents. The design stage writes this file. Agents read it and never change it.
-
-Build signature: freightline.incidents._impl.build() -> Incidents
+"""INC-1: Viewer is read-only; operator/manager may create and change incidents.
+INC-2: Resolved incidents cannot reopen; stale writes conflict without audit mutation.
+Build: build(repository: Repository) -> Incidents.
 """
 from typing import Protocol
-
+from freightline.utilities.interface import Principal, Incident, IncidentCreate, IncidentChange
 
 class Incidents(Protocol):
-    """Replace this with the operations Incidents offers. Each one needs a clause in the commit that adds it."""
+    def queue(self, actor: Principal) -> list[Incident]: ...
+    def create(self, actor: Principal, data: IncidentCreate, request_id: str) -> Incident: ...
+    def change(self, actor: Principal, incident_id: str, data: IncidentChange, request_id: str) -> Incident: ...

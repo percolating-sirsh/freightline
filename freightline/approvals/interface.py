@@ -1,9 +1,11 @@
-"""Contract for Approvals. The design stage writes this file. Agents read it and never change it.
-
-Build signature: freightline.approvals._impl.build() -> Approvals
+"""APP-1: Operator/manager may submit; only a different manager can decide pending approvals.
+APP-2: Exact positive minor-unit amounts and optimistic versions prevent duplicate decisions.
+Build: build(repository: Repository) -> Approvals. Forbidden role/self-decision => FORBIDDEN 403.
 """
 from typing import Protocol
-
+from freightline.utilities.interface import Principal, Approval, ApprovalCreate, ApprovalDecision
 
 class Approvals(Protocol):
-    """Replace this with the operations Approvals offers. Each one needs a clause in the commit that adds it."""
+    def queue(self, actor: Principal) -> list[Approval]: ...
+    def create(self, actor: Principal, data: ApprovalCreate, request_id: str) -> Approval: ...
+    def decide(self, actor: Principal, approval_id: str, data: ApprovalDecision, request_id: str) -> Approval: ...
