@@ -16,7 +16,7 @@ export function incidents(rows,user) {
 }
 /** @param {import('./api.js').Incident} item @returns {string} */
 function editIncident(item) {
-  return `<form class="incident-edit" data-incident="${esc(item.id)}" data-version="${item.version}"><input name="owner" aria-label="Exception owner" value="${esc(item.owner)}" required maxlength="80"><select name="state" aria-label="Exception state">${['open','investigating','resolved'].map(state=>`<option ${state===item.state?'selected':''}>${state}</option>`).join('')}</select><button>SAVE ↗</button></form>`;
+  return `<form class="incident-edit" data-incident="${esc(item.id)}" data-version="${item.version}"><input name="owner" aria-label="Exception owner" value="${esc(item.owner)}" required maxlength="80"><select name="state" aria-label="Exception state">${(item.state==='resolved'?['resolved']:['open','investigating','resolved']).map(state=>`<option ${state===item.state?'selected':''}>${state}</option>`).join('')}</select><button>SAVE ↗</button></form>`;
 }
 /** @param {import('./api.js').Approval[]} rows @param {import('./api.js').Principal} user @returns {string} */
 export function approvals(rows,user) {

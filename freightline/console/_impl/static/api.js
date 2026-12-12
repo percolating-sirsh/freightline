@@ -20,6 +20,6 @@ export function esc(value) { return String(value ?? '').replace(/[&<>"']/g, char
 /** @param {number} amount @returns {string} */
 export function money(amount) { return new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP',maximumFractionDigits:2}).format(amount/100); }
 /** @param {string} value @returns {string} */
-export function date(value) { return new Date(value).toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}); }
+export function date(value) { return new Date(value).toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC'; }
 /** @param {string} state @returns {string} */
 export function tag(state) { return `<span class="tag ${esc(state)}">${esc(state.replaceAll('_',' '))}</span>`; }
