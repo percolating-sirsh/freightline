@@ -6,7 +6,7 @@
    "claimed": 1797115943.696,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 6.3,
+   "minutes_in_hand": 6.4,
    "minutes_left": null,
    "module": "console",
    "note": "Terminal layout and all API-backed workflows implemented in scratch; checking contracts",
@@ -82,6 +82,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116324.5,
+ "written": 1797116324.8,
  "written_at": "2026-12-12 22:58:44 UTC"
 }
