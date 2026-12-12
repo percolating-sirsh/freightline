@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "api",
    "claimed": 1797116391.796,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 1.6,
+   "minutes_in_hand": 1.8,
    "minutes_left": null,
    "module": "api",
    "note": "Claimed API; confirmed protocols and HTTP schemas; implementing secure cookie and error boundary",
@@ -18,15 +18,15 @@
    "surface": [
     "api"
    ],
-   "worked": 1.6
+   "worked": 1.8
   },
   {
    "agent": "architect",
    "card": "application-join",
    "claimed": 1797116474.766,
-   "last_sign_minutes_ago": 0.3,
+   "last_sign_minutes_ago": 0.4,
    "machine": 0.0,
-   "minutes_in_hand": 0.3,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -38,15 +38,15 @@
    "surface": [
     "app"
    ],
-   "worked": 0.3
+   "worked": 0.4
   },
   {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 2.0,
+   "last_sign_minutes_ago": 2.1,
    "machine": 0.0,
-   "minutes_in_hand": 2.0,
+   "minutes_in_hand": 2.1,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -58,15 +58,15 @@
    "surface": [
     "repository"
    ],
-   "worked": 2.0
+   "worked": 2.1
   }
  ],
  "faults": [
   "fault line: the card docker-delivery is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
-  "count": 2,
-  "oldest_minutes": 8.0
+  "count": 3,
+  "oldest_minutes": 8.2
  },
  "open_unheld": [
   "docker-delivery"
@@ -84,6 +84,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116490.2,
- "written_at": "2026-12-12 23:01:30 UTC"
+ "written": 1797116499.6,
+ "written_at": "2026-12-12 23:01:39 UTC"
 }
