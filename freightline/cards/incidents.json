@@ -1,8 +1,8 @@
 {
  "id": "incidents",
  "module": "incidents",
- "owner": null,
- "status": "parked",
+ "owner": "architect",
+ "status": "doing",
  "surface": [
   "incidents"
  ],
