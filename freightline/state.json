@@ -24,7 +24,7 @@
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
    "minutes_in_hand": 6.2,
    "minutes_left": null,
@@ -40,7 +40,7 @@
     "project",
     "app"
    ],
-   "worked": 6.1
+   "worked": 6.2
   },
   {
    "agent": "axle",
@@ -51,12 +51,12 @@
    "minutes_in_hand": 0.7,
    "minutes_left": null,
    "module": "identity",
-   "note": null,
-   "of": null,
+   "note": "Salted passwords and signed tenant sessions pass tamper checks",
+   "of": 4,
    "reason": null,
    "staffed": 6.3,
    "state": "working",
-   "step": null,
+   "step": 3,
    "surface": [
     "identity"
    ],
@@ -82,6 +82,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116297.6,
- "written_at": "2026-12-12 22:58:17 UTC"
+ "written": 1797116300.2,
+ "written_at": "2026-12-12 22:58:20 UTC"
 }
