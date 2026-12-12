@@ -1,0 +1,13 @@
+{
+ "accept": "Typed interfaces, dependency tiers, aspect contracts, API schemas, fakes and HTML mockup define the working system",
+ "id": "enterprise-contracts",
+ "module": "contracts",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "contracts",
+  "project",
+  "app"
+ ],
+ "title": "Freightline defines tenant-safe enterprise workflows and a freight-terminal visual language"
+}
