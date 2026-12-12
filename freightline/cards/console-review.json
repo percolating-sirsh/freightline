@@ -2,8 +2,8 @@
  "accept": "UTC dates, accurate search hint, valid resolved states, desktop and mobile review with real API workflows",
  "id": "console-review",
  "module": "console",
- "owner": null,
- "status": "parked",
+ "owner": "stencil",
+ "status": "doing",
  "surface": [
   "console"
  ],
