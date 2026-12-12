@@ -3,11 +3,23 @@
  "id": "enterprise-contracts",
  "module": "contracts",
  "owner": "architect",
- "status": "doing",
+ "status": "waiting",
  "surface": [
   "contracts",
   "project",
   "app"
  ],
- "title": "Freightline defines tenant-safe enterprise workflows and a freight-terminal visual language"
+ "title": "Freightline defines tenant-safe enterprise workflows and a freight-terminal visual language",
+ "waits_on": [
+  "shipments",
+  "incidents",
+  "approvals",
+  "api",
+  "console",
+  "repository",
+  "identity",
+  "telemetry",
+  "utilities"
+ ],
+ "waits_why": "Published interfaces; final founding acceptance awaits real implementations"
 }

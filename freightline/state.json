@@ -1,34 +1,12 @@
 {
  "agents": [
   {
-   "agent": "architect",
-   "card": "enterprise-contracts",
-   "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.2,
-   "machine": 0.0,
-   "minutes_in_hand": 7.4,
-   "minutes_left": null,
-   "module": "contracts",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "staffed": 0.5,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "contracts",
-    "project",
-    "app"
-   ],
-   "worked": 7.4
-  },
-  {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "repository",
    "note": null,
@@ -40,13 +18,13 @@
    "surface": [
     "repository"
    ],
-   "worked": 0.0
+   "worked": 0.1
   },
   {
    "agent": "stencil",
    "card": "console",
    "machine": 0.0,
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "minutes_in_hand": 6.4,
    "staffed": 1.0,
    "state": "finished",
@@ -56,7 +34,7 @@
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 6.0
+  "oldest_minutes": 6.1
  },
  "open_unheld": [],
  "processors": 10,
@@ -68,9 +46,8 @@
   "subject": "telemetry: bounded request records omit query strings and validate correlation identifiers"
  },
  "working": [
-  "architect",
   "axle"
  ],
- "written": 1797116371.5,
- "written_at": "2026-12-12 22:59:31 UTC"
+ "written": 1797116377.3,
+ "written_at": "2026-12-12 22:59:37 UTC"
 }
