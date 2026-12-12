@@ -25,21 +25,11 @@
   {
    "agent": "axle",
    "card": "identity",
-   "claimed": 1797116256.32,
-   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
+   "minutes_ago": 0.0,
    "minutes_in_hand": 1.3,
-   "minutes_left": null,
-   "module": "identity",
-   "note": "Salted passwords and signed tenant sessions pass tamper checks",
-   "of": 4,
-   "reason": null,
    "staffed": 6.3,
-   "state": "working",
-   "step": 3,
-   "surface": [
-    "identity"
-   ],
+   "state": "finished",
    "worked": 1.2
   },
   {
@@ -68,9 +58,8 @@
   "subject": "identity: tenant roles are authenticated through salted credentials and expiring signed sessions"
  },
  "working": [
-  "architect",
-  "axle"
+  "architect"
  ],
- "written": 1797116332.3,
+ "written": 1797116332.5,
  "written_at": "2026-12-12 22:58:52 UTC"
 }
