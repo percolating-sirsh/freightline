@@ -3,7 +3,7 @@
  "id": "console-review",
  "module": "console",
  "owner": "stencil",
- "status": "doing",
+ "status": "done",
  "surface": [
   "console"
  ],

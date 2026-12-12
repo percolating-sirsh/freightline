@@ -1,26 +1,6 @@
 {
  "agents": [
   {
-   "agent": "stencil",
-   "card": "console-review",
-   "claimed": 1797116798.057,
-   "last_sign_minutes_ago": 0.0,
-   "machine": 0.0,
-   "minutes_in_hand": 1.8,
-   "minutes_left": null,
-   "module": "console",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "staffed": 4.9,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "console"
-   ],
-   "worked": 1.8
-  },
-  {
    "agent": "axle",
    "card": "docker-delivery",
    "claimed": 1797116821.49,
@@ -49,6 +29,16 @@
    "staffed": 1.2,
    "state": "finished",
    "worked": 6.5
+  },
+  {
+   "agent": "stencil",
+   "card": "console-review",
+   "machine": 0.0,
+   "minutes_ago": 0.0,
+   "minutes_in_hand": 1.8,
+   "staffed": 4.9,
+   "state": "finished",
+   "worked": 1.8
   }
  ],
  "faults": [
@@ -70,9 +60,8 @@
   "subject": "console: UTC timestamps and valid transitions support real desktop and mobile workflows"
  },
  "working": [
-  "axle",
-  "stencil"
+  "axle"
  ],
- "written": 1797116908.6,
+ "written": 1797116908.7,
  "written_at": "2026-12-12 23:08:28 UTC"
 }
