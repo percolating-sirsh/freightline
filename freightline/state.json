@@ -4,29 +4,29 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": 3.9,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 5.2,
+   "minutes_in_hand": 5.7,
    "minutes_left": null,
    "module": "console",
-   "note": "Claimed console; recorded API need and reading signed visual contract before building",
+   "note": "Terminal layout and all API-backed workflows implemented in scratch; checking contracts",
    "of": 5,
    "reason": "its need on freightline/console/interface.py is unanswered",
    "staffed": 1.0,
    "state": "working",
-   "step": 1,
+   "step": 3,
    "surface": [
     "console"
    ],
-   "worked": 5.2
+   "worked": 5.7
   },
   {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.7,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 5.5,
+   "minutes_in_hand": 6.0,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,15 +40,15 @@
     "project",
     "app"
    ],
-   "worked": 5.5
+   "worked": 5.9
   },
   {
    "agent": "axle",
    "card": "identity",
    "claimed": 1797116256.32,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.5,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "identity",
    "note": null,
@@ -60,13 +60,13 @@
    "surface": [
     "identity"
    ],
-   "worked": 0.0
+   "worked": 0.5
   }
  ],
  "faults": [],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 4.1
+  "oldest_minutes": 4.6
  },
  "open_unheld": [],
  "processors": 10,
@@ -82,6 +82,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116256.3,
- "written_at": "2026-12-12 22:57:36 UTC"
+ "written": 1797116285.2,
+ "written_at": "2026-12-12 22:58:05 UTC"
 }
