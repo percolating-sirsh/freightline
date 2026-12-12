@@ -24,7 +24,7 @@
    "agent": "architect",
    "card": "incidents",
    "claimed": 1797116414.317,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
@@ -86,6 +86,6 @@
   "axle",
   "stencil"
  ],
- "written": 1797116421.9,
- "written_at": "2026-12-12 23:00:21 UTC"
+ "written": 1797116422.1,
+ "written_at": "2026-12-12 23:00:22 UTC"
 }
