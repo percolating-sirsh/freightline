@@ -3,23 +3,11 @@
   {
    "agent": "architect",
    "card": "enterprise-contracts",
-   "claimed": 1797116991.83,
-   "last_sign_minutes_ago": 0.0,
    "machine": 0.1,
+   "minutes_ago": 0.0,
    "minutes_in_hand": 1.6,
-   "minutes_left": null,
-   "module": "contracts",
-   "note": null,
-   "of": null,
-   "reason": null,
    "staffed": 18.3,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "contracts",
-    "project",
-    "app"
-   ],
+   "state": "finished",
    "worked": 1.5
   },
   {
@@ -57,9 +45,7 @@
   "commit": "079a2dbbd8746681d1e8c54db330f2335d2c6a2f",
   "subject": "contracts: completed providers and readiness remain verifiable without skipped implementations"
  },
- "working": [
-  "architect"
- ],
- "written": 1797117089.3,
+ "working": [],
+ "written": 1797117089.4,
  "written_at": "2026-12-12 23:11:29 UTC"
 }
