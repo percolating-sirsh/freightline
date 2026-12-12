@@ -4,9 +4,9 @@
    "agent": "stencil",
    "card": "console",
    "claimed": 1797115943.696,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": -0.0,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "console",
    "note": null,
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": -0.0
+   "worked": 0.2
   },
   {
    "agent": "architect",
    "card": "enterprise-contracts",
    "claimed": 1797115927.06,
-   "last_sign_minutes_ago": 0.3,
+   "last_sign_minutes_ago": 0.5,
    "machine": 0.0,
-   "minutes_in_hand": 0.3,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -40,7 +40,27 @@
     "project",
     "app"
    ],
-   "worked": 0.3
+   "worked": 0.5
+  },
+  {
+   "agent": "axle",
+   "card": "utilities",
+   "claimed": 1797115954.731,
+   "last_sign_minutes_ago": -0.0,
+   "machine": 0.0,
+   "minutes_in_hand": -0.0,
+   "minutes_left": null,
+   "module": "utilities",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 1.2,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "utilities"
+   ],
+   "worked": -0.0
   }
  ],
  "faults": [
@@ -50,8 +70,7 @@
   "fault line: the card incidents is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card repository is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card shipments is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card telemetry is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card utilities is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card telemetry is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -64,8 +83,7 @@
   "incidents",
   "repository",
   "shipments",
-  "telemetry",
-  "utilities"
+  "telemetry"
  ],
  "processors": 10,
  "project": "freightline",
@@ -77,8 +95,9 @@
  },
  "working": [
   "architect",
+  "axle",
   "stencil"
  ],
- "written": 1797115943.7,
- "written_at": "2026-12-12 22:52:23 UTC"
+ "written": 1797115954.7,
+ "written_at": "2026-12-12 22:52:34 UTC"
 }
