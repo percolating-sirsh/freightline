@@ -21,26 +21,6 @@
    "worked": 0.6
   },
   {
-   "agent": "architect",
-   "card": "incidents",
-   "claimed": 1797116414.317,
-   "last_sign_minutes_ago": 0.1,
-   "machine": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "incidents",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "staffed": 8.9,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "incidents"
-   ],
-   "worked": 0.2
-  },
-  {
    "agent": "axle",
    "card": "repository",
    "claimed": 1797116371.477,
@@ -59,6 +39,16 @@
     "repository"
    ],
    "worked": 0.9
+  },
+  {
+   "agent": "architect",
+   "card": "incidents",
+   "machine": 0.0,
+   "minutes_ago": 0.0,
+   "minutes_in_hand": 0.2,
+   "staffed": 8.9,
+   "state": "finished",
+   "worked": 0.2
   }
  ],
  "faults": [
@@ -82,10 +72,9 @@
   "subject": "incidents: only operators and managers may change exception ownership and state"
  },
  "working": [
-  "architect",
   "axle",
   "stencil"
  ],
- "written": 1797116425.2,
+ "written": 1797116425.4,
  "written_at": "2026-12-12 23:00:25 UTC"
 }
