@@ -16,8 +16,9 @@ def install(app: FastAPI, boundary: Boundary, shipments: Shipments,
         return Session(user=actor)
 
     @app.get("/api/health", response_model=Health)
-    def health() -> Health:
+    def health(response: Response) -> Health:
         ready = shipments.health()
+        response.status_code = 200 if ready else 503
         return Health(status="ready" if ready else "unavailable", database=ready)
 
     @app.get("/api/shipments", response_model=Manifest)
