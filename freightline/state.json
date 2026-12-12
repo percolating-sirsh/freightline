@@ -14,6 +14,7 @@
   "fault line: 1 files of the module telemetry were edited in place in the shared folder and never put: tests/telemetry/__init__.py. Nobody holds it.",
   "fault line: 1 files of the module utilities were edited in place in the shared folder and never put: tests/utilities/__init__.py. Nobody holds it.",
   "fault line: the card identity is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card repository is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card telemetry is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card utilities is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -23,6 +24,7 @@
  },
  "open_unheld": [
   "identity",
+  "repository",
   "telemetry",
   "utilities"
  ],
@@ -35,6 +37,6 @@
   "subject": null
  },
  "working": [],
- "written": 1797115881.4,
+ "written": 1797115881.5,
  "written_at": "2026-12-12 22:51:21 UTC"
 }
